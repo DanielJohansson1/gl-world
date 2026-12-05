@@ -154,6 +154,24 @@ svg.sprite{width:150px;height:150px;flex:none;border:3px solid var(--fg)}
 body.inworld main{max-width:none;padding:0}
 #wv{position:fixed;left:0;right:0;top:0;bottom:calc(58px + env(safe-area-inset-bottom,0px));background:#2f6b2a;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
 #wc{width:100%;height:100%;display:block;image-rendering:pixelated;touch-action:none}
+#dbat{position:fixed;inset:0;z-index:45;background:#0c0910;display:flex;flex-direction:column;color:var(--fg)}
+#dbat>canvas{display:block;width:100%;max-height:52vh;aspect-ratio:130/150;object-fit:contain;image-rendering:pixelated;background:#16121c}
+#dbat .dtop{position:absolute;left:10px;right:10px;top:calc(10px + env(safe-area-inset-top,0px));display:flex;justify-content:space-between;gap:8px;pointer-events:none}
+.dbox{background:var(--field);border:3px solid var(--fg);padding:6px 8px;box-shadow:3px 3px 0 rgba(0,0,0,.5)}
+.dbox small{display:block;font-size:8px}.dhearts{display:flex;flex-wrap:wrap;gap:3px;margin-top:4px;max-width:150px}.dhearts canvas,.dhs canvas{width:18px;height:18px;image-rendering:pixelated;aspect-ratio:1;max-height:none;background:none}
+.dfoe{min-width:120px;text-align:right}.dknow{margin-top:3px;color:var(--mid);font-size:7px!important;line-height:1.7}.dbar{margin:5px 0 2px;height:12px;border:3px solid var(--fg);background:#3a3444}.dbar i{display:block;height:100%;background:#9a7ad8;box-shadow:inset 0 3px 0 #c9a6ff;transition:width .4s}
+#dbat .dfl{position:absolute;left:10px;top:calc(min(52vh, 100vw * 150 / 130) - 30px);font-size:8px;color:#c9c0d8;background:rgba(0,0,0,.5);padding:4px 6px}
+.dlow{flex:1;background:var(--bg);border-top:3px solid var(--fg);padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:8px;overflow:auto}
+.dmsg{min-height:58px;font-size:10px;line-height:1.9;cursor:pointer;position:relative;padding-right:22px}.dmsg .dtap{position:absolute;right:8px;bottom:4px;font-style:normal;font-size:9px;opacity:0}.dmsg.dready .dtap{opacity:1;animation:dtap .8s steps(2) infinite}@keyframes dtap{50%{opacity:0}}.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dmb{text-align:left;border-left-width:10px;min-height:56px;padding:8px;box-shadow:3px 3px 0 rgba(0,0,0,.5)}.dmb b{display:block;font-size:9px;font-weight:normal}.dmb small{display:block;font-size:7px;margin-top:4px;color:var(--mid)}.dmb:disabled{opacity:.5}
+.drow{display:flex;gap:8px}.drow button{flex:1;box-shadow:3px 3px 0 rgba(0,0,0,.5)}.drow .dsat{flex:2}.drow button:disabled{opacity:.5}
+.deepc .dmv{display:block;width:100%;text-align:left;background:var(--field);border:3px solid var(--fg);border-left:8px solid;padding:6px;margin:0;min-width:0}.deepc .dmv b{display:block;font-weight:normal;font-size:9px}.deepc .dmv small{display:block;font-size:7px;color:var(--mid);margin:3px 0}.deepc .dmv span{font-size:8px;line-height:1.6}
+.deepc .dpick{opacity:.45;filter:grayscale(1);box-shadow:none;transition:opacity .15s,transform .15s}.deepc .dpick[aria-pressed=true]{opacity:1;filter:none;background:#fff0b8;border-color:#e8a317;box-shadow:0 0 0 2px #ffe48a,0 0 10px 2px rgba(255,214,90,.8);transform:scale(1.02)}.deepc .dcnt{font-size:9px;color:#b8860b;margin:2px 0}.deepc .dlist{max-height:58vh;overflow:auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0}.deepc .dmv span{display:block;font-size:7px!important}.dnote{font-size:8px;line-height:1.7;margin:6px 0}
+.deepc .dpic canvas{width:96px;height:88px;image-rendering:pixelated;margin:6px auto;display:block}
+.dready .dtabs{display:flex;gap:6px;width:100%;margin:4px 0}.dready .dtabs button{flex:1;margin:0;padding:8px 4px;font-size:9px;opacity:.55}.dready .dtabs button[aria-pressed=true]{opacity:1;background:#fff0b8;box-shadow:0 0 0 2px #ffe48a}.deepc .gslots{display:block}.deepc .gslots h4{font-size:8px;color:var(--mid);margin:8px 0 4px;text-align:left}.deepc .gpick{display:flex;gap:8px;align-items:center;border-left-width:3px!important;margin-bottom:5px}.deepc .gpick i canvas,.dgear .grow i canvas{width:28px;height:28px;image-rendering:pixelated;display:block}.deepc .gpick span{flex:1;min-width:0}
+.deepc .gwear{width:100%;background:var(--field);border:3px solid var(--fg);padding:6px;margin:4px 0}.deepc .gwear>small{display:block;font-size:8px;color:#b8860b;margin-bottom:4px}.deepc .gwear>div{display:flex;gap:6px}.deepc .gslot{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;opacity:.5}.deepc .gslot.on{opacity:1}.deepc .gslot i{width:42px;height:42px;display:flex;align-items:center;justify-content:center;border:2px dashed #b8a07a}.deepc .gslot.on i{border:2px solid #e8a317;box-shadow:0 0 6px rgba(255,214,90,.8);background:#fff0b8}.deepc .gslot i canvas{width:36px;height:36px;image-rendering:pixelated}.deepc .gslot b{font-weight:normal;font-size:7px;color:var(--mid)}.deepc .gslot em{font-style:normal;font-size:6px;line-height:1.5;text-align:center}
+.dgear .glist{width:100%;max-height:52vh;overflow:auto;margin:6px 0}.dgear .grow{display:flex;gap:8px;align-items:center;text-align:left;background:var(--field);border:3px solid var(--fg);padding:6px;margin-bottom:6px}.dgear .grow b{display:block;font-weight:normal;font-size:8px}.dgear .grow small{display:block;font-size:7px;line-height:1.6;color:var(--mid);margin-top:3px}.dgear .grow>div{flex:1;min-width:0}.dgear .grow button{width:auto;margin:0;padding:6px;font-size:8px;flex:none}.dgear .grow button:disabled{opacity:.5}.dgear .grow button canvas{width:8px;height:10px;image-rendering:pixelated;margin-left:4px;vertical-align:middle}.dgear .grow button.gon{background:#fff0b8;box-shadow:0 0 0 2px #ffe48a}.dgear .dcnt{display:flex;align-items:center;justify-content:center;gap:4px}.dgear .dcnt canvas{width:10px;height:13px;image-rendering:pixelated}
+#dhud{display:flex;align-items:center;gap:6px;align-self:flex-start;background:rgba(20,14,26,.8);border:2px solid var(--fg);padding:4px 6px;pointer-events:auto}#dhud .dhs{display:flex;gap:2px}#dhud .dhs canvas{width:14px;height:14px}#dhud .dsh{color:#e8e2f4;font-size:8px;display:flex;align-items:center;gap:3px}#dhud .dsh canvas{width:10px;height:13px;image-rendering:pixelated}#dhud button{padding:3px 6px;font-size:8px}
 #whud{position:absolute;left:8px;right:8px;top:8px;display:flex;flex-direction:column;gap:6px;pointer-events:none}
 #whud b{align-self:flex-start;background:rgba(59,36,22,.85);color:var(--hd);padding:5px 8px;font-size:9px;font-weight:normal;border:2px solid var(--fg)}
 #wquest{pointer-events:auto;cursor:pointer;align-self:flex-start;background:rgba(242,217,161,.95);color:var(--fg);padding:6px 8px;font-size:8px;line-height:1.6;border:2px solid var(--fg);max-width:85%}#wquest:empty{display:none}#wquest i{font-style:normal;background:var(--fg);color:var(--hd);padding:1px 4px;margin-left:6px}
@@ -756,7 +774,13 @@ const SND = (() => {
     indoor: { name: 'Cave & tower', bpm: 54, chords: [
         [[57, 60, 64, 71], 33], [[57, 60, 64, 71], 33], [[53, 57, 60, 64], 29], [[53, 57, 60, 64], 29],
         [[55, 59, 62, 66], 31], [[55, 59, 62, 66], 31], [[52, 55, 59, 62], 28], [[52, 56, 59, 64], 28]],
-      melody: null, scale: [81, 84, 86, 88, 91, 93], arp: null, padVol: .034, bassVol: .07, drips: true, bells: 'sparse' }
+      melody: null, scale: [81, 84, 86, 88, 91, 93], arp: null, padVol: .034, bassVol: .07, drips: true, bells: 'sparse' },
+    battle: { name: 'The Deep: battle', bpm: 138, drive: true, chords: [
+        [[57, 60, 64, 69], 45], [[57, 60, 64, 69], 45], [[53, 57, 60, 65], 41], [[55, 59, 62, 67], 43],
+        [[57, 60, 64, 69], 45], [[53, 57, 60, 65], 41], [[50, 53, 57, 62], 38], [[52, 56, 59, 64], 40]],
+      melody: [[[0, 69, 2], [2, 72, 2], [4, 76, 3], [7, 74, 1]], [[0, 72, 2], [2, 71, 2], [4, 69, 4]], [[0, 65, 2], [2, 69, 2], [4, 72, 2], [6, 74, 2]], [[0, 74, 3], [3, 71, 1], [4, 67, 4]],
+        [[0, 76, 2], [2, 77, 2], [4, 76, 2], [6, 72, 2]], [[0, 77, 3], [3, 76, 1], [4, 72, 4]], [[0, 74, 2], [2, 72, 2], [4, 69, 2], [6, 65, 2]], [[0, 68, 4], [4, 71, 4]]],
+      arp: [0, 2, 3, 2, 1, 2, 3, 2], arpVol: .02, padVol: .012, bassVol: .07, leadVol: .042 }
   };
   // The music is "recorded" once per area into a sound clip (an offline render, ~1 s of work), then looped.
   // Looping a finished clip is very light for a phone, so a busy game can't make it stutter.
@@ -781,6 +805,10 @@ const SND = (() => {
       if (T.bells === 'answer' && !secA && (s === 0 || s === 3 || s === 6) && hash(step) % 3 !== 0) bell('music', mtof(ch[hash(step + 7) % 4] + 12), t, 1.6, .034, out, c);
       if (T.bells === 'sparse' && s % 2 === 0 && hash(step) % (T.drips ? 8 : 6) === 0) bell('music', mtof(T.scale[hash(step + 3) % T.scale.length]), t, 2.4, T.drips ? .028 : .032, out, c);
       if (T.birds && s === 0 && hash(step + 11) % 3 === 0) { const bt = t + (hash(step) % 7) * spb * .5, f = 2600 + hash(step + 2) % 900; for (let k = 0; k < 3; k++) N(f * (1 + k * .06), bt + k * .09, .07, { type: 'sine', vol: .018, slide: 1.35, slideT: .05 }); }
+      if (T.drive) { N(mtof(bass + (s % 4 === 3 ? 12 : 0)), t, spb * .8, { type: 'triangle', vol: T.bassVol, a: .004, cut: 900 });
+        if (s % 4 === 0) N(120, t, .16, { type: 'sine', vol: .11, slide: .33, slideT: .1 });
+        if (s % 2 === 1) N(5200 + hash(step) % 600, t, .03, { type: 'square', vol: .006, cut: 7000 });
+        if (s === 4 && hash(step + 1) % 2) N(1900, t, .07, { type: 'triangle', vol: .012, slide: .5, cut: 3000 }); }
       if (T.drips && hash(step + 5) % 14 === 0) N(1700 + hash(step + 9) % 1100, t + spb * .3, .25, { type: 'sine', vol: .03, slide: 1.6, slideT: .04 });
     }
     return o0 + steps * spb - o0;                        // loop length in seconds
@@ -869,7 +897,7 @@ const SND = (() => {
 })();
 
 function sfx(k){SND.sfx(k)}
-const TRACK_FOR={village:'village',shrine:'forest',forest:'forest',tower:'indoor',cave:'indoor',salon:'indoor',rose:'indoor'};
+const TRACK_FOR={village:'village',shrine:'forest',forest:'forest',tower:'indoor',cave:'indoor',deep:'indoor',salon:'indoor',rose:'indoor'};
 function musicFor(area){const t=typeof trackFor==='function'?trackFor(area):TRACK_FOR[area];if(S.settings.music&&t)SND.play(t)}
 function pop(){if(!S.settings.anim)return;const e=document.querySelector('.sprite');if(e)e.animate([{transform:'scale(1)'},{transform:'scale(1.08)'},{transform:'scale(1)'}],{duration:250})}
 function volApply(){const st=S.settings,m=(st.musicVol!=null?st.musicVol:100)/100,f=(st.soundVol!=null?st.soundVol:100)/100;SND.setVol('music',.55*m);SND.setVol('sfx',.9*f);SND.setVol('voice',.85*f)}/* 100% = the old fixed levels; SOUND VOLUME moves sound effects and voices together */
@@ -920,7 +948,8 @@ function readBackup(inp){const f=inp.files&&inp.files[0];inp.value='';if(!f)retu
 r.onload=()=>{try{const o=JSON.parse(r.result),d=o&&o.data;if(!o||o.app!=='grindlife'||!d||!d.pts||!Array.isArray(d.tasks)||!Array.isArray(d.log))throw 0;loadPend={at:o.at||Date.now(),data:d};render()}catch(e){toast('That is not a Hearthsvale backup')}};
 r.onerror=()=>toast('Could not read that file');r.readAsText(f)}
 function applyBackup(){if(!loadPend)return;S=loadPend.data;loadPend=null;ensure();save();render();toast('Backup loaded!');sfx('lvl')}
-function done(id,at){const t=S.tasks.find(t=>t.id==id);if(!t||t.done||(at?dayN(t.id,at)>=2:finished(t)))return;const p0={...S.pts},lv0={};Object.keys(NAMES).forEach(k=>lv0[k]=Lv(k));
+function done(id,at){const n0=S.log.length;doneInner(id,at);if(S.log.length>n0&&typeof deepTask==='function')deepTask(S.log[S.log.length-1])}
+function doneInner(id,at){const t=S.tasks.find(t=>t.id==id);if(!t||t.done||(at?dayN(t.id,at)>=2:finished(t)))return;const p0={...S.pts},lv0={};Object.keys(NAMES).forEach(k=>lv0[k]=Lv(k));
 const before=Lv(t.stat);
 const e={t:at||Date.now(),id,stat:t.stat,pts:t.pts,dis:0};if(at)e.late=1;const first=!S.log.some(x=>day(x.t)===day(e.t));S.log.push(e);e.pts=gain(t.stat,t.pts);if(first)e.show=1;e.sh=0;if(t.once)t.done=true;
 const w=wk(e.t),n=S.log.filter(x=>x.stat===t.stat&&wk(x.t)===w).length,k=w+t.stat;let m='';
@@ -1881,7 +1910,8 @@ function buildCave() {
   M.g[8][6] = 'c'; M.solid[8][6] = 0; M.g[7][6] = 'c'; M.solid[7][6] = 0;
   [[3, 3], [8, 5], [4, 6]].forEach(([x, y]) => { prop('stalag', x, y); block(x, y, 1, 1); });
   [[2, 2], [9, 2], [7, 6], [3, 5]].forEach(([x, y]) => prop('crystal', x, y));
-  M.warps.push({ x: 6, y: 8, to: 'village', tx: 35, ty: 16 }); M.dark = 0.35;
+  M.warps.push({ x: 6, y: 8, to: 'village', tx: 35, ty: 16 }, { x: 5, y: 1, to: 'deep', tx: 0, ty: 0 }); M.dark = 0.35;
+  prop('deepcrack', 5, 0, { hidden: 1 });
   return M;
 }
 
@@ -2054,6 +2084,7 @@ function matSprite(w, h, draw, mats, opts = {}) {
 // ---------------- props ----------------
 const PROP_ART = {};
 function propCanvas(p) {
+  if (p.type === 'deepcrack' || p.type === 'deepdown' || p.type === 'gloomling') return deepProp(p);
   const key = p.type + (p.sleep ? 'Z' : '') + (p.act || '') + (p.quiet ? 'q' : '') + (p.got ? p.got.join('') : '') + (p.w || '') + (p.roof || '') + (p.bakery || '') + (p.wren ? 'wr' : '') + (p.honey ? 'hy' : '') + (p.lit ? 'L' : '') + (p.stage != null ? 's' + p.stage : '') + (p.pegs != null ? 'p' + p.pegs : '') + (p.type === 'zwork' || p.type === 'salon' ? 'z' + (p.f || 0) : '') + (p.h ? 'h' : '') + (p.v ? 'v' : '') + (['tree', 'pine', 'bush', 'oak', 'fern', 'mush', 'flowers', 'thicket'].includes(p.type) ? hsh(p.x, p.y) % 3 : '');
   if (PROP_ART[key]) return PROP_ART[key];
   let c, ax = 0, ay = 0;   // anchor: where the footprint's top-left tile sits inside the canvas
@@ -3048,6 +3079,7 @@ function cineWalk(a, tnow) {
   return { c: npcPose(a.id, d === 0 ? { view: 'back', step: f } : d === 1 ? { step: f } : { view: 'side', step: f }), flip: d === 3, bob: !side && f ? 1 : 0 };
 }
 function itemCanvas(kind) {
+  if (kind === 'sandbag' || kind === 'anvil') return deepObjCanvas(kind);
   const k = 'item_' + kind; if (PROP_ART[k]) return PROP_ART[k].c;
   let c;
   if (kind === 'dumbbell') c = matSprite(18, 10, a => { a.rect(1, 1, 4, 8, 'pl'); a.rect(13, 1, 4, 8, 'pl'); a.rect(5, 4, 8, 2, 'br'); }, { pl: ['#3b3f4a', '#55596a', '#2a2d36'], br: ['#e8bf4f', '#fff1a8', '#b8860b'] });
@@ -4494,7 +4526,7 @@ function zgEnd(after) {
 
 // ---- runtime
 let WR = null;   // { maps, cur, p:{x,y,dir,moving,anim}, spirit:{x,y}, trail:[], joy, keys, raf, dlg, hint }
-const W_MAPS = () => ({ village: buildVillage(), tower: buildTower(), cave: buildCave(), forest: buildForest(), tent: buildTent(), salon: buildSalon(), shrine: buildShrine(), rose: buildRose() });
+const W_MAPS = () => ({ deep: buildDeepFloor(DS().at), village: buildVillage(), tower: buildTower(), cave: buildCave(), forest: buildForest(), tent: buildTent(), salon: buildSalon(), shrine: buildShrine(), rose: buildRose() });
 function worldView() {
   return `<div id="wv"><canvas id="wc"></canvas>
 <div id="whud"><b id="warea"></b><span id="wquest"></span></div>
@@ -4530,6 +4562,7 @@ function worldEntities() {
   if (WR.cur === 'village') {
     E.push({ id: 'kai', npc: 1, x: 21, y: 9 }, { id: 'bjorn', npc: 1, x: 30, y: 15 }, { id: 'orvel', npc: 1, x: 8, y: 15 }, { id: 'rose', npc: 1, x: 17, y: 27 }, { id: 'fisher', npc: 1, x: 11, y: 27 });
     E.push({ id: 'boulder', obj: 'boulder', x: f.boulder ? 37 : 35, y: 16, solid: 1 });
+    if (dStory() >= 1 || WR.sbOut) E.push({ id: 'sandbag', obj: 'sandbag', x: SANDBAG.x, y: SANDBAG.y, solid: 1 }, { id: 'anvil', obj: 'anvil', x: ANVIL.x, y: ANVIL.y, solid: 1 });
     if (!f.door) E.push({ id: 'runedoor', obj: 'runedoor', x: 5, y: 15, solid: 1, flat: 1 });
   } else if (WR.cur === 'shrine') {
     E.push({ id: 'bell', obj: 'bell', x: 7.5, y: 8, solid: 0, noShadow: 1, lift: 6 });
@@ -4537,6 +4570,7 @@ function worldEntities() {
     if (wq('orvel') === 1) E.push({ id: 'glasses', obj: 'glasses', x: 5, y: 3, lift: 13, pick: 1, noShadow: 1 });
   } else if (WR.cur === 'cave') {
     if (wq('bjorn') === 1) E.push({ id: 'dumbbell', obj: 'dumbbell', x: 8, y: 2, pick: 1 });
+    const C = WR.maps.cave, open = deepOpen(); C.props.forEach(q => { if (q.type === 'deepcrack') q.hidden = !open; }); C.solid[1][5] = open ? 0 : 1; C.g[1][5] = open ? 'c' : C.g[1][5];
   } else if (WR.cur === 'forest') {
     const nw = NS('wren'), np = NS('pip'), M = WR.maps.forest;
     if (nw.ask && !nw.box) E.push({ id: 'toolbox', obj: 'toolbox', x: 5, y: 4, pick: 1 });
@@ -4625,6 +4659,9 @@ function worldTick(now) {
     if (w && circusGate() && w.to !== 'village' && !(w.to === 'tent' && circusStage() === 'tent')) { p.x = px0; p.y = py0; w = null; if (!WR.gateSaid || performance.now() - WR.gateSaid > 4000) { WR.gateSaid = performance.now(); dialog('me', [gateLine()]); } }
     if (w && WR.night && ((w.to === 'tower' && WS().f.door && inBed('orvel')) || w.to === 'salon')) { p.x = px0; p.y = py0 + .25; const who = w.to === 'salon' ? 'Ferro is' : 'Orvel is'; w = null; if (!WR.doorSaid || performance.now() - WR.doorSaid > 4000) { WR.doorSaid = performance.now(); dialog(null, sleepMsg(who, who === 'Ferro is' ? 'The salon is dark. Through the window, Ferro is asleep on his sofa, wearing a silk eye mask.' : null)); } }
     if (w && w.to === 'rose' && !WS().f.roseRoom) { p.x = px0; p.y = py0; w = null; if (!WR.doorSaid || performance.now() - WR.doorSaid > 4000) { WR.doorSaid = performance.now(); dialog(null, ['The bakery door is closed. Rose is usually right outside.']); } }
+    if (w && w.down && !deepClear()) { p.x = px0; p.y = py0; w = null; if (!WR.doorSaid || performance.now() - WR.doorSaid > 4000) { WR.doorSaid = performance.now(); dialog(null, ['Thick gloom fills the stairwell. Clear this floor first.']); } }
+    if (w && w.to === 'deep' && !deepOpen()) w = null;
+    if (w && w.to === 'deep' && !w.down && WR.cur === 'cave') { const ww = w; w = null; p.x = px0; p.y = py0 + .35; WR.joy = null; readyCard(() => worldWarp(ww)); }
     if (w && (w.to !== 'tower' || WS().f.door) && (w.to !== 'tent' || CIRC().arrived)) worldWarp(w);
   }
   // Spirit trots after you
@@ -4632,6 +4669,7 @@ function worldTick(now) {
   // refresh the hero if gear/levels changed (e.g. after a reward)
   const hk = JSON.stringify([gear(), Lv('STR'), Lv('INT'), Lv('CHA')]); if (hk !== WR.heroKey) { WR.heroKey = hk; WR.hero = heroCanvas(); WR.frames = {}; }
   if (WR.cine) cineTick(now);
+  if (WR.cur === 'deep') deepTick(now, dt); else if (WR.cur === 'cave') deepCaveTick();
   if (WR.cur === 'village' && !WR.cine && zgStage() === 'build' && Math.hypot(p.x - 43.5, p.y - 14) < 6 && (!WR.hamT || now - WR.hamT > 6500)) { WR.hamT = now; [0, 380, 760].forEach(ms => setTimeout(() => sfx('hammer'), ms)); }   // Wren hammering at Ziggy's workshop
   if (WR.cur === 'village' && !WR.cine && famStage() === 'build' && Math.hypot(p.x - 14.5, p.y - 14.5) < 6 && (!WR.hamT || now - WR.hamT > 6500)) { WR.hamT = now; [0, 380, 760].forEach(ms => setTimeout(() => sfx('hammer'), ms)); }   // Wren hammering at the site
   const lk = !!worldLocked(); if (lk !== WR.lk) { WR.lk = lk; document.body.classList.toggle('wlock', lk); }
@@ -4640,7 +4678,7 @@ function worldTick(now) {
 }
 function worldWarp(w) {
   WR.busy = 1; const cv = WR.cv; cv.style.transition = 'opacity .18s'; cv.style.opacity = 0;
-  musicFor(w.to); setTimeout(() => { WR.cur = w.to; WR.p.x = w.tx + .5; WR.p.y = w.ty + (w.to === 'village' ? .3 : -.2); WR.spirit = { x: WR.p.x - .6, y: WR.p.y }; WR.trail = []; worldEntities(); worldHud(); cv.style.opacity = 1; setTimeout(() => { WR.busy = 0; if (w.to === 'village' && S.petScene && !opOn()) setTimeout(() => petCinematic(), 300); if (w.to === 'tent') { const first = circusStage() === 'tent', done = () => { if (first) { CIRC().tentSeen = 1; save(); worldHud(); dialog('me', ['So that\'s what Orvel meant...', 'Every real thing I do out there will hurt it. Time to get to work.']); } };
+  musicFor(w.to); setTimeout(() => { if (w.to === 'deep') deepPrep(w); WR.cur = w.to; WR.p.x = w.tx + .5; WR.p.y = w.ty + (w.to === 'village' ? .3 : -.2); WR.spirit = { x: WR.p.x - .6, y: WR.p.y }; WR.trail = []; worldEntities(); worldHud(); cv.style.opacity = 1; setTimeout(() => { WR.busy = 0; if (w.to === 'deep' && !w.down) deepEnter(w); if (w.to === 'village' && S.petScene && !opOn()) setTimeout(() => petCinematic(), 300); if (w.to === 'tent') { const first = circusStage() === 'tent', done = () => { if (first) { CIRC().tentSeen = 1; save(); worldHud(); dialog('me', ['So that\'s what Orvel meant...', 'Every real thing I do out there will hurt it. Time to get to work.']); } };
           if (CIRC().revealed !== wk() && !boss().won) { CIRC().revealed = wk(); save(); circusReveal(done); } else done(); } }, 150); }, 190);
 }
 // stepping onto the steep stairs needs Discipline
@@ -4667,7 +4705,7 @@ function worldNear() {
   if (WR.cur === 'village' && Math.hypot(43.5 - p.x, 14.6 - p.y) < 1.5 && !best && zgStage() === 'build') best = { id: 'zsite' };
   WR.near = best;
   const b = document.getElementById('wact'); if (!b) return;
-  const lab = !best ? '' : best.act ? (() => { const B = actState(); return B.pending ? 'HIT IT' : B.staggered ? 'FINISH IT' : 'LOOK'; })() : best.id === 'board' || best.id === 'wagon' || best.id === 'site' || best.id === 'zsite' ? 'LOOK' : best.npc ? 'TALK' : best.id === 'boulder' ? 'PUSH' : best.id === 'runedoor' ? 'READ' : best.id === 'bell' ? 'RING' : best.id === 'bed' ? 'REST' : best.id === 'sleepdoor' ? (WR.cur === 'rose' ? 'LOOK' : 'KNOCK') : best.pick ? 'TAKE' : 'LOOK';
+  const lab = !best ? '' : best.act ? (() => { const B = actState(); return B.pending ? 'HIT IT' : B.staggered ? 'FINISH IT' : 'LOOK'; })() : best.id === 'board' || best.id === 'wagon' || best.id === 'site' || best.id === 'zsite' ? 'LOOK' : best.npc ? 'TALK' : best.id === 'sandbag' ? 'TRAIN' : best.id === 'anvil' && DS().bench ? 'USE' : best.id === 'boulder' ? 'PUSH' : best.id === 'runedoor' ? 'READ' : best.id === 'bell' ? 'RING' : best.id === 'bed' ? 'REST' : best.id === 'sleepdoor' ? (WR.cur === 'rose' ? 'LOOK' : 'KNOCK') : best.pick ? 'TAKE' : 'LOOK';
   if (b.textContent !== lab) b.textContent = lab; b.hidden = !best || !!WR.dlg || !!(WR.cine && WR.cine.nap);
 }
 function worldAct() {
@@ -4680,6 +4718,8 @@ function worldAct() {
   if (e.id === 'site' && !circusGate() && famStage() === 'build') return dialog(null, ['Wren\'s building site. Fresh planks, sawdust, and a pencil sketch of round windows.', 'A note is pinned to a beam: "FOR THE HONEYFIELDS".']);
   if (e.id === 'site' && !circusGate()) return dialog(null, ['An old wooden frame. Someone started rebuilding this house long ago, then stopped.', 'The beams are grey and dusty, but still standing.'].concat(NS('wren').met != null ? ['Wren would know what to do with this.'] : []));
   if (circusGate()) return dialog('me', [gateLine()]);
+  if (e.id === 'sandbag') return sandbagTalk();
+  if (e.id === 'anvil') return benchTalk();
   if (e.id === 'boulder') {
     if (f.boulder) return dialog(null, ['The boulder rests to the side now.']);
     if (Lv('STR') < WQ.bjorn.req) return dialog(null, ['You push with everything you have...', 'It won\'t budge. Maybe with a bit more strength...']);
@@ -4701,6 +4741,739 @@ function worldAct() {
   if (e.id === 'feather') { NS('pip').feather = 1; save(); sfx('ok'); worldEntities(); worldHud(); return dialog(null, ['A long blue feather, caught on a branch.', 'Pip will want this back next time he\'s in town.']); }
   if (e.id === 'table') return dialog(null, ['Old Orvel\'s desk. Star charts, scribbled notes... and a cold cup of tea.']);
 }
+// The Deep (STR mini game) preview art, drawn with the game's own helpers (matSprite, propCanvas, heroCanvas, CL).
+// Loaded into the game page for previews; the same code goes into hearthsvale.html once DJ OKs it.
+const GLOOM = {
+  b: ['#8a8496', '#aaa4b6', '#5e586a'],      // gloom body
+  d: ['#6e6880', '#8c86a0', '#4a4458'],      // darker gloom
+  w: ['#5a5368', '#78708a', '#3c3648'],      // wings
+  cap: ['#5b4f86', '#7a6ea8', '#3e3460'],    // nightcap
+  pom: ['#e8e2f4', '#ffffff', '#b8b0cc'],
+  s: ['#77707f', '#958ea0', '#4f4a58'],      // stone
+  c: ['#6c6080', '#857a9a', '#4e4560'],      // cushion
+  l: ['#4a4552', '#5e5868', '#332f3a'],      // legs
+};
+const GLOW = '#c9a6ff', LID = '#2c2636';
+const DEEP_ART = {};
+function sleepyEye(a, x, y, w) { for (let i = 0; i < w; i++) { a.det(x + i, y, LID); a.det(x + i, y + 1, GLOW); } }
+function creatureCanvas(kind) {
+  if (DEEP_ART[kind]) return DEEP_ART[kind];
+  let c;
+  if (kind === 'lump') {          // Lazy Lump: a grey blob that would rather nap
+    c = matSprite(32, 24, a => {
+      a.ell(16, 16, 14, 7.5, 'b'); a.ell(15, 11, 10, 7, 'b'); a.ell(22, 13, 6, 5, 'b');
+      sleepyEye(a, 9, 11, 4); sleepyEye(a, 18, 11, 4);
+      a.det(13, 16, LID); a.det(14, 16, LID); a.det(15, 16, LID); a.det(14, 17, '#b8b0cc'); a.det(15, 18, '#b8b0cc');   // open mouth + drool
+      [[5, 18], [24, 19], [11, 20], [20, 8]].forEach(([x, y]) => a.det(x, y, '#9a94a8'));
+    }, GLOOM);
+  } else if (kind === 'bat') {    // Snooze Bat: nightcap on, eyes half shut
+    c = matSprite(36, 26, a => {
+      for (let i = 0; i < 11; i++) { const h = 9 - Math.floor(i * .6); a.rect(12 - i, 10 + Math.floor(i / 3), 1, h - (i % 3 === 2 ? 2 : 0), 'w'); a.rect(23 + i, 10 + Math.floor(i / 3), 1, h - (i % 3 === 2 ? 2 : 0), 'w'); }
+      a.ell(18, 14, 6.5, 6.5, 'b'); a.rect(13, 6, 2, 3, 'b'); a.rect(21, 6, 2, 3, 'b');
+      for (let j = 0; j < 6; j++) a.rect(13 + Math.round(j * 1.3), 7 - j, Math.max(2, Math.round(10 - j * 1.6)), 1, 'cap');
+      a.rect(21, 2, 2, 1, 'cap'); a.rect(23, 3, 1, 2, 'cap'); a.ell(24, 6, 1.6, 1.6, 'pom'); a.rect(12, 8, 12, 2, 'pom');
+      sleepyEye(a, 14, 13, 3); sleepyEye(a, 19, 13, 3);
+      a.det(17, 17, '#f4f0ff'); a.det(19, 17, '#f4f0ff'); a.det(18, 17, LID);   // tiny fangs
+      a.rect(16, 21, 1, 2, 'd'); a.rect(20, 21, 1, 2, 'd');
+    }, GLOOM);
+  } else if (kind === 'mites') {  // Dust Mites: a little swarm of fuzz
+    c = matSprite(36, 22, a => {
+      [[8, 14, 5], [20, 9, 4.5], [28, 16, 4]].forEach(([x, y, r], n) => {
+        a.ell(x, y, r, r, n === 1 ? 'd' : 'b');
+        for (let k = 0; k < 10; k++) { const t = k / 10 * Math.PI * 2 + n; a.px(x + Math.cos(t) * (r + 1), y + Math.sin(t) * (r + 1), n === 1 ? 'd' : 'b'); }
+        a.det(x - 2, y - 1, GLOW); a.det(x + 1, y - 1, GLOW); a.det(x - 2, y - 2, LID); a.det(x + 1, y - 2, LID);
+      });
+    }, GLOOM);
+  } else if (kind === 'golem') {  // Couch Golem (boss of depth 1): a stone sofa that sits on you
+    c = matSprite(62, 46, a => {
+      a.rect(9, 5, 44, 20, 's'); a.ell(31, 6, 22, 3, 's');
+      a.rect(1, 17, 10, 22, 's'); a.rect(51, 17, 10, 22, 's'); a.ell(6, 17, 5, 3, 's'); a.ell(56, 17, 5, 3, 's');
+      a.rect(9, 24, 44, 15, 's');
+      a.rect(11, 25, 19, 7, 'c'); a.rect(32, 25, 19, 7, 'c');
+      a.rect(4, 39, 5, 5, 'l'); a.rect(53, 39, 5, 5, 'l'); a.rect(20, 39, 4, 4, 'l'); a.rect(38, 39, 4, 4, 'l');
+      for (let i = 0; i < 6; i++) { a.det(19 + i, 13, GLOW); a.det(37 + i, 13, GLOW); a.det(19 + i, 12, LID); a.det(37 + i, 12, LID); }   // heavy-lidded glowing eyes
+      a.det(18, 11, LID); a.det(43, 11, LID); a.det(17, 10, LID); a.det(44, 10, LID);
+      for (let i = 0; i < 12; i++) a.det(25 + i, 19 + (i % 4 === 0 ? 1 : 0), LID);   // a long bored mouth
+      [[14, 8], [15, 9], [15, 10], [47, 18], [46, 19], [5, 30], [6, 31], [56, 33]].forEach(([x, y]) => a.det(x, y, '#3d3846'));   // cracks
+      [[12, 6], [13, 6], [48, 6], [3, 20], [58, 21], [10, 37]].forEach(([x, y]) => a.det(x, y, '#5e8a5a'));   // moss
+      a.det(20, 27, '#9a90b0'); a.det(40, 28, '#9a90b0');
+    }, GLOOM);
+  } else if (kind === 'sandbag') {   // Sir Sandbag: Bjørn's old sack dummy on a post, grumpy face painted on, a patch on his belly
+    c = matSprite(20, 30, a => {
+      a.rect(4, 26, 12, 3, 'wd'); a.rect(9, 21, 2, 6, 'wd');
+      a.ell(10, 13, 7.5, 9, 'sk'); a.rect(5, 18, 10, 4, 'sk'); a.rect(8, 3, 4, 2, 'rp'); a.ell(10, 2, 2.5, 1.5, 'sk');
+      a.rect(11, 15, 4, 4, 'pt');
+      [[11, 15], [13, 15], [15, 16], [11, 18], [14, 19]].forEach(([x, y]) => a.det(x, y, '#e8e2c8'));     // stitches round the patch
+      a.det(6, 8, '#3b2416'); a.det(7, 9, '#3b2416'); a.det(8, 9, '#3b2416'); a.det(13, 9, '#3b2416'); a.det(12, 9, '#3b2416'); a.det(14, 8, '#3b2416');   // cross painted brows
+      a.det(7, 11, '#3b2416'); a.det(8, 11, '#3b2416'); a.det(12, 11, '#3b2416'); a.det(13, 11, '#3b2416');   // eyes
+      for (let i = 0; i < 5; i++) a.det(8 + i, i === 0 || i === 4 ? 15 : 14, '#3b2416');                      // a frown
+      [[5, 20], [14, 6], [6, 15], [15, 21]].forEach(([x, y]) => a.det(x, y, '#a8875a'));
+    }, { sk: ['#c8a670', '#e0c48e', '#94744a'], rp: ['#8a5a32', '#a8703f', '#5a3820'], wd: ['#7a4c2a', '#9a6638', '#4e2f1a'], pt: ['#5f7fa8', '#7f9fc8', '#3f5f88'] });
+  }
+  return (DEEP_ART[kind] = c);
+}
+// the crack at the back of Bjørn's cave: stone steps going down into the grey mist
+function crackCanvas() {
+  if (DEEP_ART.crack) return DEEP_ART.crack;
+  const W = [4, 6, 8, 9, 10, 11, 12, 12, 13, 13, 14, 14, 14, 15, 15, 15, 16, 16, 16, 17, 17, 17, 18, 18, 18, 19, 19, 20];   // a jagged split, wider at the floor
+  const base = matSprite(30, 32, a => {
+    W.forEach((w, y) => { const j = hsh(y, 3, 9) % 3 - 1, x = 15 - Math.floor(w / 2) + j; a.rect(x - 2, y + 2, w + 4, 1, 'r'); });
+    W.forEach((w, y) => { const j = hsh(y, 3, 9) % 3 - 1, x = 15 - Math.floor(w / 2) + j; a.rect(x, y + 3, w, 1, 'h'); });
+    for (let j = 0; j < 5; j++) a.rect(9 + j, 17 + j * 3, 13 - j * 2, 2, 's' + j);
+  }, { r: ['#4a4352', '#5e566a', '#2a2530'], h: ['#120c1a', '#2a1f3a', '#08050c'], s0: ['#6a6276', '#8a8296', '#3e3848'], s1: ['#544d60', '#6a6276', '#322c3a'], s2: ['#423c4e', '#544d60', '#28232e'], s3: ['#322d3c', '#423c4e', '#1e1a24'], s4: ['#26222e', '#322d3c', '#16131a'] });
+  const c = document.createElement('canvas'); c.width = 30; c.height = 32; const g = c.getContext('2d'); g.drawImage(base, 0, 0);
+  g.fillStyle = 'rgba(201,166,255,.45)'; [[12, 7, 3], [16, 5, 2], [13, 11, 4], [17, 13, 2], [12, 15, 2], [15, 9, 2]].forEach(([x, y, w]) => g.fillRect(x, y, w, 1));   // mist curling out
+  g.fillStyle = 'rgba(220,214,235,.35)'; [[10, 1, 3], [17, 0, 3], [13, 2, 4], [19, 3, 2]].forEach(([x, y, w]) => g.fillRect(x, y, w, 1));
+  return (DEEP_ART.crack = c);
+}
+function stairsDownCanvas() {
+  if (DEEP_ART.down) return DEEP_ART.down;
+  return (DEEP_ART.down = matSprite(18, 16, a => { a.rect(0, 0, 18, 16, 'h'); for (let j = 0; j < 4; j++) a.rect(1 + j, 2 + j * 3, 16 - j * 2, 2, 's' + j); },
+    { h: ['#120c1a', '#1e1628', '#08050c'], s0: ['#6a6276', '#8a8296', '#3e3848'], s1: ['#544d60', '#6a6276', '#322c3a'], s2: ['#423c4e', '#544d60', '#28232e'], s3: ['#322d3c', '#423c4e', '#1e1a24'] }));
+}
+// a little grey gloom shard for the HUD
+function shardPx() {
+  const c = matSprite(7, 9, a => { a.rect(2, 1, 3, 7, 'g'); a.rect(1, 3, 1, 4, 'g'); a.rect(5, 2, 1, 4, 'g'); a.det(3, 2, '#e8e2f4'); a.det(3, 3, '#c9a6ff'); }, { g: ['#8a8496', '#b8b0cc', '#5e586a'] });
+  return c;
+}
+// a pixel heart for the battle HUD: 1 full, .5 half, 0 empty
+function heartPx(fill) {
+  const P = ['.XX.XX.', 'XrrXrrX', 'XrwrrrX', 'XrrrrrX', '.XrrrX.', '..XrX..', '...X...'];
+  const c = document.createElement('canvas'); c.width = 7; c.height = 7; const g = c.getContext('2d');
+  P.forEach((row, y) => [...row].forEach((ch, x) => { if (ch === '.') return; let col = ch === 'X' ? '#2a1620' : ch === 'w' ? '#ffd0d8' : '#e0405a'; if (ch !== 'X' && (fill === 0 || (fill === .5 && x > 3))) col = '#5a4a58'; g.fillStyle = col; g.fillRect(x, y, 1, 1); }));
+  return c;
+}
+// Bjørn's anvil (by the gym, later the shard bench) and a piece of brightstone
+function deepObjCanvas(kind) {
+  if (DEEP_ART['o_' + kind]) return DEEP_ART['o_' + kind]; let c;
+  if (kind === 'sandbag') c = creatureCanvas('sandbag');
+  if (kind === 'anvil') c = matSprite(24, 19, a => {
+    a.rect(5, 3, 17, 5, 'ir'); a.rect(1, 4, 4, 3, 'ir'); a.rect(0, 5, 1, 1, 'ir'); a.rect(10, 8, 7, 3, 'ir'); a.rect(7, 11, 13, 2, 'ir');
+    a.rect(7, 13, 13, 6, 'wd'); [5, 6, 7, 11, 12].forEach(x => a.det(x, 3, '#c8d0dc')); a.det(2, 4, '#b8c0cc'); [[9, 15], [14, 16], [12, 14], [17, 17]].forEach(([x, y]) => a.det(x, y, '#5a3820'));
+  }, { ir: ['#4a4e5a', '#6e7484', '#2e3038'], wd: ['#7a4c2a', '#9a6638', '#4e2f1a'] });
+  return (DEEP_ART['o_' + kind] = c);
+}
+function brightPx() {
+  return DEEP_ART.bright || (DEEP_ART.bright = matSprite(9, 11, a => { a.rect(3, 1, 3, 9, 'g'); a.rect(2, 3, 1, 5, 'g'); a.rect(6, 2, 1, 6, 'g'); a.rect(1, 5, 1, 3, 'g'); a.det(4, 2, '#fffbe0'); a.det(4, 3, '#fff1a8'); a.det(3, 4, '#fffbe0'); }, { g: ['#e8bf4f', '#ffe48a', '#b8860b'] }));
+}
+// cave gear icons (14x14): bought at the shard bench, worn in the Deep
+const GEAR_MAT = { lt: ['#c8a670', '#e0c48e', '#94744a'], bl: ['#5f7fa8', '#7f9fc8', '#3f5f88'], wh: ['#e8e2d4', '#ffffff', '#b8b0a0'], br: ['#7a4c2a', '#9a6638', '#4e2f1a'], gd: ['#e8bf4f', '#fff1a8', '#b8860b'], rd: ['#c23b2c', '#e06a5a', '#8c2a1f'], gr: ['#4f8a5a', '#78b070', '#2f5a3a'], mt: ['#9aa5b1', '#cfd6de', '#5e6773'], pk: ['#e58aa8', '#ffc2cf', '#b8607e'], ds: ['#6a5a8a', '#8a7aaa', '#4a3a6a'] };
+function gearIcon(id) {
+  const k = 'g_' + id; if (DEEP_ART[k]) return DEEP_ART[k]; let c;
+  const S = f => matSprite(14, 14, f, GEAR_MAT);
+  if (id === 'patch') c = S(a => { a.rect(2, 2, 10, 10, 'bl'); [[2, 2], [5, 2], [8, 2], [11, 2], [2, 6], [11, 6], [2, 11], [5, 11], [8, 11], [11, 11]].forEach(([x, y]) => a.det(x, y, '#e8e2c8')); a.det(5, 6, '#3f5f88'); a.det(8, 6, '#3f5f88'); });
+  if (id === 'belt') c = S(a => { a.rect(0, 5, 14, 5, 'br'); a.rect(5, 4, 4, 7, 'mt'); a.rect(6, 6, 2, 3, 'br'); a.rect(1, 2, 3, 3, 'wh'); a.det(2, 1, '#ffffff'); });
+  if (id === 'glasses') c = S(a => { a.ell(4, 7, 3, 3, 'gd'); a.ell(10, 7, 3, 3, 'gd'); a.rect(6, 6, 2, 1, 'gd'); }), (() => { const g = c.getContext('2d'); g.fillStyle = '#cfe8f5'; g.fillRect(3, 6, 2, 2); g.fillRect(9, 6, 2, 2); g.fillStyle = '#ffffff'; g.fillRect(3, 6, 1, 1); g.fillRect(9, 6, 1, 1); })();
+  if (id === 'vest') c = S(a => { a.rect(3, 2, 8, 11, 'rd'); a.rect(1, 3, 3, 6, 'rd'); a.rect(10, 3, 3, 6, 'rd'); a.rect(6, 2, 2, 4, 'wh'); for (let y = 5; y < 13; y += 3) a.rect(3, y, 8, 1, 'br'); });
+  if (id === 'whistle') c = S(a => { a.rect(1, 6, 11, 3, 'mt'); a.rect(11, 5, 2, 5, 'mt'); [3, 6, 9].forEach(x => a.det(x, 7, '#2a2d36')); a.det(4, 2, '#3b2416'); a.det(4, 3, '#3b2416'); a.det(5, 2, '#3b2416'); a.det(3, 4, '#3b2416'); a.det(9, 1, '#3b2416'); a.det(9, 2, '#3b2416'); a.det(10, 1, '#3b2416'); a.det(8, 3, '#3b2416'); });
+  if (id === 'lunch') c = S(a => { a.rect(1, 5, 12, 8, 'pk'); a.rect(1, 4, 12, 2, 'rd'); a.rect(5, 1, 4, 1, 'br'); a.rect(5, 1, 1, 4, 'br'); a.rect(8, 1, 1, 4, 'br'); a.rect(6, 8, 2, 2, 'gd'); });
+  if (id === 'band') c = S(a => { a.ell(7, 7, 6, 4, 'rd'); a.ell(7, 7, 4, 2, 'wh'); a.det(7, 7, '#ffffff'); }), (() => { const g = c.getContext('2d'); g.fillStyle = '#f0d7a0'; g.fillRect(4, 6, 6, 3); g.fillStyle = '#4fb84f'; g.fillRect(6, 4, 2, 1); g.fillRect(5, 5, 4, 1); })();
+  if (id === 'streak') c = S(a => { a.ell(7, 7, 6, 6, 'gd'); a.ell(7, 7, 4, 4, 'ds'); }), (() => { const g = c.getContext('2d'); g.fillStyle = '#ff9a3c'; g.fillRect(6, 4, 2, 6); g.fillRect(5, 6, 4, 3); g.fillStyle = '#ffe48a'; g.fillRect(6, 7, 2, 2); })();
+  if (id === 'cloak') c = S(a => { a.rect(4, 1, 6, 3, 'gr'); a.rect(3, 4, 8, 3, 'gr'); a.rect(2, 7, 10, 3, 'gr'); a.rect(1, 10, 12, 3, 'gr'); a.rect(6, 1, 2, 2, 'gd'); }), (() => { const g = c.getContext('2d'); g.fillStyle = '#b8f5a0'; [[4, 6], [9, 8], [5, 11], [10, 11], [7, 9]].forEach(([x, y]) => g.fillRect(x, y, 1, 1)); })();
+  return (DEEP_ART[k] = c);
+}
+function deepProp(p) {
+  if (p.type === 'deepcrack') return { c: crackCanvas(), ax: 7, ay: 2 };
+  if (p.type === 'deepdown') return { c: stairsDownCanvas(), ax: 1, ay: 0 };
+  const c = creatureCanvas(p.kind); return { c, ax: (c.width - 16) / 2, ay: c.height - 14 };
+}
+
+// ===================== Hearthsvale: the Deep (STR mini game: turn-based battles under Bjørn's cave) =====================
+// Plan: "Hearthsvale: Gloom Cave battles (STR mini game) plan" (Claude Doc). Depth 1 = floors 1-5, the Couch Golem on floor 5.
+// Save: WS().deep = { at: floor you're on, cp: checkpoint floor, clear: {floor: [creature index]}, hp, hpDay, items, shards, moves, load, got, drop, beat }
+const DEEP_MAX = 5;                                           // depth 1 only for now
+const deepOpen = () => wq('bjorn') === 3 && (DS().story || 0) >= 2;   // after Bjørn's dumbbell quest AND his Sir Sandbag lesson
+function DS() { const ws = WS(); const d = ws.deep || (ws.deep = { at: 1, cp: 1, clear: {}, items: {}, shards: 0, moves: [], load: [], got: [], drop: {}, beat: {} }); return d; }
+// ---- cave gear: bought at the shard bench with gloom shards, worn in 3 slots, only works in the Deep (DJ, 2026-12-05)
+const GEAR = {
+  patch:   { name: "SIR SANDBAG'S PATCH", slot: 'charm', cost: 6,  txt: 'The first time a hit would take your last heart in a fight, you keep half a heart' },
+  belt:    { name: 'CHALK BELT',          slot: 'body',  cost: 8,  txt: 'Your first hit in every fight never misses and does +50%' },
+  glasses: { name: "ORVEL'S READING GLASSES", slot: 'head', cost: 10, txt: 'READ UP doesn\'t use up your turn' },
+  vest:    { name: 'PADDED VEST',         slot: 'body',  cost: 12, txt: 'The first time a creature makes you drowsy or dusty in a fight, you shrug it off' },
+  whistle: { name: "PIP'S TIN WHISTLE",   slot: 'charm', cost: 12, txt: 'The first time a creature attacks in a fight, it dances to your tune instead' },
+  lunch:   { name: "ROSE'S LUNCHBOX",     slot: 'charm', cost: 14, txt: 'Your satchel holds 12 instead of 9, and cookies heal half a heart more' },
+  band:    { name: 'LUCKY SWEATBAND',     slot: 'head',  cost: 15, txt: 'Great hits also heal half a heart' },
+  streak:  { name: 'STREAK BAND',         slot: 'charm', cost: 18, txt: '+3% damage for every day in a row you\'ve done a real-life task, up to +15%' },
+  cloak:   { name: 'GLOWMOSS CLOAK',      slot: 'body',  cost: 25, txt: '+1 heart in the Deep' }
+};
+const G_ORDER = ['patch', 'belt', 'glasses', 'vest', 'whistle', 'lunch', 'band', 'streak', 'cloak'], G_SLOTS = ['head', 'body', 'charm'], G_SLOTN = { head: 'HEAD', body: 'BODY', charm: 'CHARM' };
+const dGear = () => DS().gear || (DS().gear = []), dWear = () => DS().wear || (DS().wear = {});
+const dW = id => Object.values(dWear()).includes(id);
+function dStreak() { const days = new Set(S.log.filter(e => !e.late).map(e => dn(e.t))); let t = dn(); if (!days.has(t)) t--; let n = 0; while (days.has(t)) { n++; t--; } return n; }
+const satMax = () => dW('lunch') ? 12 : 9;
+const deepMaxHp = () => 2 * (3 + Math.floor(Lv('CHA') / 3) + (dW('cloak') ? 1 : 0));   // in half hearts: 3 hearts + 1 per 3 Heart levels (+1 with the Glowmoss cloak)
+function deepHp() { const d = DS(), t = dn(); if (d.hpDay !== t) { d.hpDay = t; d.hp = deepMaxHp(); } d.hp = Math.min(d.hp, deepMaxHp()); return d.hp; }
+
+// ---- the moves: each keeper teaches theirs at a level of their stat (only once the Deep is open and their story quest is done)
+const DMOVES = {
+  lift:   { name: 'HEAVY LIFT', st: 'STR', who: 'bjorn', lv: 5, tag: 'BIG HIT', rest: 1, base: 6, k: 1, txt: 'Big hit, needs 1 turn of rest after' },
+  step:   { name: 'QUICK STEP', st: 'STR', who: 'bjorn', lv: 7, tag: 'HIT + DODGE', base: 2, k: .6, dodge: 1, txt: 'Light hit, and you dodge the next attack' },
+  swing:  { name: 'KETTLEBELL SWING', st: 'STR', who: 'bjorn', lv: 10, tag: 'HIT + WEAKEN', base: 4, k: .8, weak: 1, txt: 'Knocks the creature off balance: its next move is weaker' },
+  spike:  { name: 'SPIKE', st: 'STR', who: 'bjorn', lv: 13, tag: 'BEATS FLYERS', base: 5, k: .9, fly: 1.6, txt: 'Strong hit from above, extra damage on flying creatures' },
+  onetwo: { name: 'ONE-TWO', st: 'STR', who: 'bjorn', lv: 16, tag: 'TWO HITS', base: 2, k: .55, two: 1, txt: 'Two hits, the second is stronger if the first landed' },
+  burpee: { name: 'BURPEE SLAM', st: 'STR', who: 'bjorn', lv: 20, tag: 'HUGE HIT', rest: 2, base: 10, k: 1.3, txt: 'The biggest hit, needs 2 turns of rest after' },
+  spark:  { name: 'SPARK', st: 'INT', who: 'orvel', lv: 6, tag: 'SPELL', base: 4, k: 1, spell: 1, txt: 'Basic spell' },
+  readup: { name: 'READ UP', st: 'INT', who: 'orvel', lv: 9, tag: 'FIND WEAKNESS', read: 1, txt: 'Your next hit on the creature does extra' },
+  flash:  { name: 'LANTERN FLASH', st: 'INT', who: 'orvel', lv: 15, tag: 'BIG SPELL', rest: 1, base: 8, k: 1.2, spell: 1, txt: 'Big spell, needs 1 turn of rest after' },
+  guard:  { name: 'GUARD', st: 'DIS', who: 'kai', lv: 7, tag: 'HALF DAMAGE', guard: 1, txt: 'Halve the next hit' },
+  focus:  { name: 'FOCUS', st: 'DIS', who: 'kai', lv: 10, tag: 'NEXT x2', focus: 1, txt: 'Your next move does double' },
+  shake:  { name: 'SHAKE IT OFF', st: 'DIS', who: 'kai', lv: 14, tag: 'CLEAR + HEAL', shake: 1, txt: 'Clear drowsy or dusty, and heal half a heart' },
+  breath: { name: 'DEEP BREATH', st: 'CHA', who: 'rose', lv: 3, tag: 'HEAL 1', heal: 2, txt: 'Heal 1 heart, can\'t be used two turns in a row' },
+  wind:   { name: 'SECOND WIND', st: 'CHA', who: 'rose', lv: 12, passive: 1, tag: 'ALWAYS ON', txt: 'Once per battle, when you drop to 1 heart you get 1 back. Always on, it needs no slot' }
+};
+const DM_ORDER = ['lift', 'breath', 'spark', 'guard', 'step', 'readup', 'swing', 'focus', 'wind', 'spike', 'shake', 'flash', 'onetwo', 'burpee'];
+const KEEPER = { bjorn: 'Bjørn', orvel: 'Orvel', kai: 'Kai', rose: 'Rose' };
+const STC = { STR: '#c0392b', INT: '#2f6fd0', DIS: '#3f9b3f', CHA: '#d9658f' };
+function moveCard(ids, next) {
+  const rows = ids.map(id => { const m = DMOVES[id]; return `<div class="dmv" style="border-left-color:${STC[m.st]}"><b>${m.name}</b><small>${KEEPER[m.who]} · ${SHORT[m.st]} ${m.lv}</small><span>${m.txt}</span></div>`; }).join('');
+  fxCard('deepc', `<small class="tpk">THE DEEP</small><h3>${ids.length > 1 ? 'NEW MOVES!' : 'NEW MOVE!'}</h3><div class="dlist">${rows}</div>${DS().moves.filter(id => !DMOVES[id].passive).length > 4 ? '<p class="dnote">Pick which 4 to bring with the MOVES button.</p>' : ''}`, 'GOT IT!', next, 'tier');
+}
+function loadoutCard(intro, after) {
+  const d = DS(), own = DM_ORDER.filter(id => d.moves.includes(id) && !DMOVES[id].passive);
+  const draw = () => own.map(id => { const m = DMOVES[id], on = d.load.includes(id); return `<button class="dmv dpick" aria-pressed="${on}" data-id="${id}" style="border-left-color:${STC[m.st]}"><b>${m.name}</b><small>${SHORT[m.st]} · ${m.tag}</small></button>`; }).join('');
+  fxCard('deepc', `<small class="tpk">THE DEEP</small><h3>${intro ? 'PICK YOUR MOVES' : 'MOVES'}</h3><p class="dnote">${intro ? 'Tap a move to bring it or leave it behind. You can bring 4 into each fight. The bright ones are coming with you.' : 'Bring up to 4 into battle. The bright ones are coming with you.'}</p><p class="dcnt"></p><div class="dlist"></div>`, intro ? 'DONE, LET\'S GO!' : 'DONE', () => { save(); worldHud(); if (after) after(); }, 'click');
+  if (intro) { const o = document.querySelector('.ovl.deepc'); if (o) o.onclick = null; }   // the first time, you have to press DONE
+  const box = document.querySelector('.deepc .dlist'), cnt = document.querySelector('.deepc .dcnt'), redraw = () => { box.innerHTML = draw(); cnt.textContent = 'BRINGING ' + d.load.length + ' OF 4'; }; redraw();   // filled after fxCard, which hooks its first button up as DONE
+  box.onclick = e => { const b = e.target.closest('.dpick'); if (!b) return; const id = b.dataset.id, i = d.load.indexOf(id);
+    if (i >= 0) { if (d.load.length > 1) d.load.splice(i, 1); } else if (d.load.length < 4) d.load.push(id); else { toast('Take one out first (4 max)'); return; }
+    sfx('click'); redraw(); };
+}
+
+// ---- items: the first task of each stat each day puts one in your satchel, the weekly bonus a big cookie
+const DITEMS = {
+  cookie: { name: "ROSE'S COOKIE", st: 'CHA', txt: 'Heal 2 hearts', from: 'Rose slipped a cookie in your satchel.' },
+  shake:  { name: 'PROTEIN SHAKE', st: 'STR', txt: '+30% STR damage for 3 turns', from: 'Bjørn left a protein shake in your satchel.' },
+  tea:    { name: "ORVEL'S TEA", st: 'INT', txt: '+30% spell damage for 3 turns', from: 'Orvel packed a flask of tea for you.' },
+  charm:  { name: 'BELL CHARM', st: 'DIS', txt: 'Blocks one attack completely', from: 'Kai tied a little bell charm to your satchel.' },
+  big:    { name: 'BIG COOKIE', st: 'CHA', txt: 'Full heal', from: 'Rose baked you a BIG cookie for your weekly bonus!' }
+};
+const ITEM_OF = { CHA: 'cookie', STR: 'shake', INT: 'tea', DIS: 'charm' };
+const satCount = () => Object.values(DS().items).reduce((a, b) => a + b, 0);
+function deepTask(e) {                                         // called after a real-life task is checked off
+  if (!e || e.late || !deepOpen()) return; const d = DS(), t = dn(e.t);
+  deepHp(); d.hp = Math.min(deepMaxHp(), d.hp + (e.stat === 'CHA' ? 4 : 2));   // real life heals you: 1 heart, 2 for a Heart task
+  const give = id => { if (satCount() >= satMax()) return; d.items[id] = (d.items[id] || 0) + 1; (d.got = d.got || []).push(id); };
+  const k = t + e.stat; if (!d.drop[k]) { d.drop[k] = 1; give(ITEM_OF[e.stat]); }
+  if (e.bk) give('big');
+  Object.keys(d.drop).forEach(x => { if (parseInt(x) < t - 8) delete d.drop[x]; });
+  save();
+}
+
+// ---- creatures from the gloom
+// weak / strong: what a move counts as (magic = spells, hits = any physical move, quick, heavy, double)
+const DTAG = { magic: 'MAGIC', hits: 'HITS', quick: 'QUICK HITS', heavy: 'HEAVY HITS', double: 'DOUBLE HITS' };
+const QUICK = ['step', 'spike', 'onetwo'], HEAVY = ['lift', 'burpee', 'swing'];
+const moveTags = (id, m) => m.spell ? ['magic'] : ['hits'].concat(QUICK.includes(id) ? ['quick'] : [], HEAVY.includes(id) ? ['heavy'] : [], m.two ? ['double'] : []);
+const CRE = {
+  lump:  { name: 'LAZY LUMP', weak: ['magic'], strong: ['hits'], hp: 24, atk: 2, shards: 1, intro: 'A Lazy Lump blocks the way! It looks way too comfy...' },
+  bat:   { name: 'SNOOZE BAT', weak: ['quick'], strong: ['heavy'], hp: 20, atk: 1, shards: 1, fly: 1, intro: 'A Snooze Bat flutters down, yawning!' },
+  mites: { name: 'DUST MITES', weak: ['magic', 'double'], strong: ['heavy'], hp: 28, atk: 1, shards: 2, intro: 'A swarm of Dust Mites puffs up from the floor!' },
+  sandbag: { name: 'SIR SANDBAG', weak: [], strong: [], hp: 16, atk: 1, shards: 0, practice: 1, intro: 'Sir Sandbag stands perfectly still. He believes in you.' },
+  golem: { name: 'COUCH GOLEM', weak: ['heavy'], strong: ['magic'], hp: 110, atk: 3, shards: 10, boss: 1, intro: 'The Couch Golem rises with a long, bored groan!' }
+};
+const FLOORS = { 1: ['lump', 'lump'], 2: ['lump', 'bat'], 3: ['bat', 'mites', 'lump'], 4: ['mites', 'bat', 'mites'], 5: ['golem'] };
+function buildDeepFloor(n) {
+  const W = n === 5 ? 12 : 14, H = n === 5 ? 10 : 11, M = makeMap(W, H, 'c'), { block, prop } = mapTools(M), s = n * 7;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const edge = x === 0 || x === W - 1 || y === 0 || y === H - 1 || (y === 1 && hsh(x, 1, s) % 2) || (x === 1 && hsh(1, y, s) % 2) || (x === W - 2 && hsh(W - 2, y, s) % 2) || (y === H - 2 && hsh(x, H - 2, s) % 3 === 0); if (edge) { M.g[y][x] = 'Y'; M.solid[y][x] = 1; } }
+  const up = n === 5 ? 6 : 2 + (n % 3) * 3, free = (x, y) => !M.solid[y][x] && Math.abs(x - up) + Math.abs(y - 2) > 2 && !(x >= W - 4 && y >= H - 4);
+  M.g[1][up] = 'c'; M.solid[1][up] = 0; M.g[2][up] = 'c'; M.solid[2][up] = 0; prop('deepcrack', up, 0); M.warps.push({ x: up, y: 1, to: 'cave', tx: 5, ty: 3 }); M.arrive = [up, 2];
+  if (n < 5) { const dx = W - 3, dy = H - 3; for (let j = -1; j <= 1; j++) for (let i = -1; i <= 1; i++) { M.g[dy + j][dx + i] = 'c'; M.solid[dy + j][dx + i] = 0; } prop('deepdown', dx, dy); M.warps.push({ x: dx, y: dy, to: 'deep', down: 1, tx: 0, ty: 0 }); M.down = [dx, dy]; }
+  let k = 0; for (let y = 2; y < H - 2; y++) for (let x = 2; x < W - 2; x++) { if (!free(x, y)) continue; const h = hsh(x, y, s + 3) % 100; if (h < 7) { prop('stalag', x, y); block(x, y, 1, 1); } else if (h < 12 && k < 5) { prop('crystal', x, y); k++; } }
+  const done = (DS().clear[n] || []);
+  const spots = n === 5 ? [[5.5, 5]] : [[W / 2 - 1, H / 2 - 1], [W / 2 + 2, 3], [3, H - 4]];
+  FLOORS[n].forEach((kind, i) => { if (done.includes(i) || (CRE[kind].boss && DS().beat[kind])) return; let [x, y] = spots[i]; x = Math.round(x); y = Math.round(y); for (let j = -1; j <= 1; j++) for (let ii = -1; ii <= 1; ii++) if (M.solid[y + j] && M.solid[y + j][x + ii] && !(M.g[y + j][x + ii] === 'Y')) { M.solid[y + j][x + ii] = 0; M.props = M.props.filter(q => !(q.x === x + ii && q.y === y + j && q.type === 'stalag')); }
+    prop('gloomling', x, y, { kind, i, hx: x, hy: y, tx: x, ty: y, wt: 0 }); });
+  M.dark = .5; M.deep = n;
+  return M;
+}
+const deepClear = () => { const M = WR.maps.deep; return !M.props.some(q => q.type === 'gloomling'); };
+function deepPrep(w) {                                         // build the floor you're about to step onto
+  const d = DS(); if (w.down) d.at = Math.min(DEEP_MAX, (WR.maps.deep.deep || d.at) + 1);
+  const M = buildDeepFloor(d.at); M.bg = paintGround(M); WR.maps.deep = M; w.tx = M.arrive[0]; w.ty = M.arrive[1] + 1; save();
+}
+function deepTick(now, dt) {                                   // creatures drift around their spot; touching one starts a battle
+  const M = WR.maps.deep, p = WR.p; if (!M || WR.battle) return;
+  M.props.forEach(q => { if (q.type !== 'gloomling') return;
+    if (q.kind !== 'golem') { if (now > q.wt) { q.tx = q.hx + (Math.random() * 3 - 1.5); q.ty = q.hy + (Math.random() * 2 - 1); q.wt = now + 1800 + Math.random() * 2200; }
+      const dx = q.tx - q.x, dy = q.ty - q.y, L = Math.hypot(dx, dy); if (L > .05) { const st = Math.min(L, .7 * dt), nx = q.x + dx / L * st, ny = q.y + dy / L * st; if (!blocked(M, nx + .5, ny + .6)) { q.x = nx; q.y = ny; } else q.wt = 0; } }
+    if (!WR.dlg && !WR.busy && !WR.cine && !(WR.grace && now < WR.grace) && Math.hypot(q.x + .5 - p.x, q.y + .6 - p.y) < (q.kind === 'golem' ? 1.6 : .85)) deepBattle(q);
+  });
+}
+function deepCaveTick() {                                     // the first time you see the crack in Bjørn's cave
+  if (!deepOpen() || DS().crack || WR.dlg || WR.busy || WR.cine || document.querySelector('.ovl')) return;
+  DS().crack = 1; save(); dialog(null, ['A crack has split open at the back of the cave.', 'Cold grey mist curls out of it, and stone steps lead down into the dark...']);
+}
+function deepEnter(w) {                                        // after warping in: cards for new moves, items that came in, the first-time line
+  const d = DS(), got = (d.got || []).splice(0);
+  const lines = []; if (!d.seen) { d.seen = 1; lines.push('Stone steps lead down into the dark. Grey mist hangs in the air.', 'Shapes move in the gloom down here...'); }
+  got.forEach(id => lines.push(DITEMS[id].from)); save();
+  if (lines.length) dialog(null, lines);
+}
+
+// ---- the battle screen
+let DB = null;                                                 // the battle in progress
+function deepBattle(q) {
+  if (WR.battle) return; WR.battle = 1; WR.busy = 1; WR.joy = null; const j = document.getElementById('wjoy'); if (j) j.hidden = true;
+  if (S.settings.music) SND.play('battle');
+  deepSwoop(CRE[q.kind].boss, () => deepBattleOpen(q));
+}
+// the way into a battle: two quick flashes, then the screen goes black in one of four swoops (the boss gets a purple shake first)
+function deepSwoop(boss, open, force) {
+  const cv = document.createElement('canvas'), W = innerWidth, H = innerHeight, dpr = Math.min(2, devicePixelRatio || 1); cv.width = W * dpr; cv.height = H * dpr;
+  cv.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;z-index:46;pointer-events:auto'; document.body.appendChild(cv);
+  const g = cv.getContext('2d'); g.scale(dpr, dpr); const kind = force || ['iris', 'blinds', 'sweep', 'tiles'][Math.floor(Math.random() * 4)];
+  const r = WR.cv.getBoundingClientRect(), px = W / 2, py = r.top + r.height / 2;   // you're always in the middle of the view
+  const flash = boss ? 1300 : 700, dur = 1300, t0 = performance.now(); sfx(boss ? 'growl' : 'reveal'); if (boss) worldShake();
+  const tick = now => {
+    const t = now - t0; g.clearRect(0, 0, W, H);
+    if (t < flash) { const k = Math.floor(t / (boss ? 160 : 120)) % 2; g.fillStyle = boss ? (k ? 'rgba(150,90,230,.55)' : 'rgba(0,0,0,.25)') : (k ? 'rgba(255,255,255,.75)' : 'rgba(0,0,0,0)'); g.fillRect(0, 0, W, H); }
+    else { const a = Math.min(1, (t - flash) / dur), e = a * a * (3 - 2 * a); g.fillStyle = '#000';
+      if (kind === 'iris') { const R = Math.max(1, Math.hypot(W, H) * (1 - e)); g.beginPath(); g.rect(0, 0, W, H); g.moveTo(px + R, py); g.arc(px, py, R, 0, Math.PI * 2, true); g.fill('evenodd'); }
+      if (kind === 'blinds') { const n = 10, h = H / n; for (let i = 0; i < n; i++) { const w = W * Math.min(1, Math.max(0, e * 1.6 - i * .06)); g.fillRect(i % 2 ? W - w : 0, i * h, w, h + 1); } }
+      if (kind === 'sweep') { g.beginPath(); g.moveTo(px, py); g.arc(px, py, Math.hypot(W, H), -Math.PI / 2, -Math.PI / 2 + e * Math.PI * 2); g.closePath(); g.fill(); }
+      if (kind === 'tiles') { const s = 32, cols = Math.ceil(W / s), rows = Math.ceil(H / s); for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) { const d = (x / cols + y / rows) / 2, k = Math.min(1, Math.max(0, (e - d * .7) / .3)); if (k > 0) { const z = s * k; g.fillRect(x * s + (s - z) / 2, y * s + (s - z) / 2, z + .5, z + .5); } } }
+      if (a >= 1) { g.fillRect(0, 0, W, H); open(); cv.style.transition = 'opacity .7s'; setTimeout(() => { cv.style.opacity = 0; }, 150); setTimeout(() => cv.remove(), 900); return; } }
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+function deepBattleOpen(q) {
+  const d = DS(), C = CRE[q.kind], f = C.practice ? 1 : WR.maps.deep.deep, sc = Math.pow(1.15, f - 1), hp0 = C.practice ? Math.round(12 + Lv('STR') * 3.2) : Math.round(C.hp * (C.boss ? 1 : sc));   // Sir Sandbag takes 3 or 4 good hits at any Strength
+  DB = { q, f, kind: q.kind, C, hp: hp0, max: hp0, atk: C.atk + (C.boss ? 0 : Math.floor((f - 1) / 2)), turn: 0, rest: {}, last: null, st: {}, fx: [], t0: performance.now(), wind: 0, busy: 0, wind2: 0 };
+  deepHp(); if (C.practice) DB.hp0 = d.hp;                     // practice never costs you hearts
+  const o = document.createElement('div'); o.id = 'dbat'; o.innerHTML = `<canvas></canvas><div class="dtop"><div class="dbox"><small>YOU</small><div class="dhearts"></div></div><div class="dbox dfoe"><small>${C.name}</small><div class="dbar"><i></i></div><small>${C.practice ? 'TRAINING DUMMY' : 'GLOOM'}</small><small class="dknow"></small></div></div><div class="dfl">${C.practice ? 'PRACTICE · OUTSIDE THE GYM' : 'THE DEEP · FLOOR ' + f + (C.boss ? ' · BOSS' : '')}</div>
+<div class="dlow"><div class="dbox dmsg"></div><div class="dgrid"></div><div class="drow"><button class="dsat"></button><button class="drun">RUN</button></div></div>`;
+  document.body.appendChild(o); DB.el = o; DB.cv = o.querySelector('canvas');
+  if (q.first) o.querySelector('.drun').hidden = true; o.querySelector('.drun').onclick = () => deepRun(); o.querySelector('.dsat').onclick = () => deepSatchel();
+  const tap = () => { if (DB && DB.skip) DB.skip(); }; o.querySelector('.dmsg').onclick = tap; DB.cv.onclick = tap;
+  deepDrawHud(); deepButtons(); DB.raf = requestAnimationFrame(deepScene);
+  deepSay([C.intro], () => { DB.busy = 0; deepButtons(); });
+}
+function deepKnow(read) {                                      // Read Up shows the creature's weakness and strength (and it's remembered for that kind)
+  const d = DS(); d.known = d.known || {}; if (read) d.known[DB.kind] = 1; save(); deepDrawHud();
+}
+function deepDrawHud() {
+  if (!DB) return; const kn = DS().known && DS().known[DB.kind], kb = DB.el.querySelector('.dknow');
+  if (kb) kb.innerHTML = kn ? 'Weak to: ' + DB.C.weak.map(w => DTAG[w]).join(', ') + '<br>Strong vs: ' + DB.C.strong.map(w => DTAG[w]).join(', ') : ''; const o = DB.el, hp = DS().hp, max = deepMaxHp(), H = o.querySelector('.dhearts'); H.innerHTML = '';
+  for (let i = 0; i < max / 2; i++) { const f = hp >= i * 2 + 2 ? 1 : hp === i * 2 + 1 ? .5 : 0, c = heartPx(f); H.appendChild(c); }
+  o.querySelector('.dbar i').style.width = Math.max(0, DB.hp / DB.max * 100) + '%';
+  o.querySelector('.dsat').textContent = 'SATCHEL (' + satCount() + ')';
+}
+function deepButtons(sat) {
+  if (!DB) return; const g = DB.el.querySelector('.dgrid'), d = DS();
+  if (sat) {
+    const ids = Object.keys(DITEMS).filter(id => d.items[id]);
+    g.innerHTML = (ids.length ? ids.map(id => `<button class="dmb" data-it="${id}" style="border-left-color:${STC[DITEMS[id].st]}"><b>${DITEMS[id].name} x${d.items[id]}</b><small>${DITEMS[id].txt}</small></button>`).join('') : '<p class="dnote" style="grid-column:1/3">Your satchel is empty. Real-life tasks fill it up.</p>') + '<button class="dmb dback" style="grid-column:1/3"><b>◄ BACK TO MOVES</b></button>';
+  } else {
+    const L = d.load.filter(id => d.moves.includes(id) && !DMOVES[id].passive);
+    let any = 0; g.innerHTML = L.map(id => { const m = DMOVES[id], r = DB.rest[id] || 0, no = r > 0 || (m.heal && DB.last === id); if (!no) any = 1; return `<button class="dmb" data-mv="${id}" ${no ? 'disabled' : ''} style="border-left-color:${STC[m.st]}"><b>${m.name}</b><small>${SHORT[m.st]} · ${m.tag}${r > 0 ? ' · REST ' + r : no ? ' · NOT TWICE' : ''}</small></button>`; }).join('');
+    if (!any) g.innerHTML += '<button class="dmb" data-wait="1" style="border-left-color:#9a90b0"><b>CATCH YOUR BREATH</b><small>Rest this turn</small></button>';
+  }
+  g.querySelectorAll('button').forEach(b => { b.disabled = b.disabled || !!DB.busy; b.onclick = () => { if (DB.busy) return; if (b.dataset.mv) deepMove(b.dataset.mv); else if (b.dataset.wait) deepWait(); else if (b.dataset.it) deepItem(b.dataset.it); else deepButtons(); }; });
+  DB.el.querySelector('.dsat').disabled = !!DB.busy || !!sat; DB.el.querySelector('.drun').disabled = !!DB.busy; deepDrawHud();
+}
+function deepSatchel() { if (!DB || DB.busy) return; sfx('click'); deepButtons(1); }
+function deepSay(lines, then) {                                // one line at a time; tap the box to hurry
+  if (!DB) return; DB.busy = 1; deepButtons(); const box = DB.el.querySelector('.dmsg'); let i = 0;
+  const step = () => { if (!DB) return; if (i >= lines.length) { DB.skip = null; then && then(); return; } box.innerHTML = lines[i++] + '<i class="dtap">▼</i>'; box.classList.remove('dready'); sfx('tick');
+    const at = performance.now(); setTimeout(() => DB && box.classList.add('dready'), 350);   // each line waits for a tap (the short wait stops a double tap skipping one)
+    DB.skip = () => { if (performance.now() - at < 350) return; DB.skip = null; step(); }; };
+  step();
+}
+const dpow = st => Lv(st);
+function deepMatch(id, m) {                                    // 1.5 for a weakness, a strength cuts it down
+  const tg = moveTags(id, m), C = DB.C;
+  if (C.weak.some(w => tg.includes(w))) return 'weak'; if (C.strong.some(s => tg.includes(s))) return 'strong'; return '';
+}
+const DMUL = { lump: { weak: 1.5, strong: .75 }, bat: { weak: 1.5, strong: 1 }, mites: { weak: 1.4, strong: .7 }, golem: { weak: 1.3, strong: .5 } };
+function deepHitCalc(m, id) {                                  // damage of one hit of move m
+  const B = DB, buff = m.spell ? (B.st.tea > 0 ? 1.3 : 1) : (B.st.shake > 0 ? 1.3 : 1);
+  let v = (m.base + dpow(m.spell ? 'INT' : 'STR') * m.k) * buff * (.88 + Math.random() * .24);
+  if (m.fly && B.C.fly) v *= m.fly; if (B.st.read) { v *= 1.5; B.st.read = 0; } if (B.st.focus) { v *= 2; B.st.focus = 0; }
+  const mt = id ? deepMatch(id, m) : ''; if (mt) v *= DMUL[B.kind][mt];
+  if (dW('streak')) v *= 1 + Math.min(.15, .03 * dStreak()); if (dW('belt') && !B.beltUsed) v *= 1.5;
+  if (B.st.wall > 0) v *= .5; const crit = Math.random() < .08; if (crit) v *= 1.5;
+  return { v: Math.max(1, Math.round(v)), crit, mt };
+}
+function deepMove(id) {
+  const B = DB, m = DMOVES[id], L = []; B.busy = 1; Object.keys(B.rest).forEach(k => { if (B.rest[k] > 0) B.rest[k]--; }); if (m.rest) B.rest[id] = m.rest + 1; B.last = id;
+  if (B.st.drowsy && !m.shake && Math.random() < .5) { B.st.drowsy = 0; return deepSay(['You\'re so drowsy... you doze off for a moment.'], deepFoe); }
+  B.st.drowsy = 0;
+  const sure = dW('belt') && !B.beltUsed;
+  const hits = () => { if (B.st.dusty && !m.shake && !sure && Math.random() < .4) { B.st.dusty = 0; L.push(m.name + '! ...but the dust gets in your eyes. Miss!'); return; } B.st.dusty = 0;
+    if (B.kind === 'bat' && HEAVY.includes(id) && !sure && Math.random() < .4) { L.push(m.name + '! ...the Snooze Bat flutters out of the way. Miss!'); B.seen = 1; return; }
+    let r = deepHitCalc(m, id); if (sure) { B.beltUsed = 1; L.push('Your chalk belt keeps your grip sure!'); } B.hp -= r.v; deepFx('hit', r.v, m.spell); L.push(m.name + '!' + (r.crit ? ' A great hit!' : '') + ' ' + r.v + ' damage.' + (r.mt === 'weak' ? ' It really hurts it!' : r.mt === 'strong' ? ' It barely felt that.' : ''));
+    if (r.crit && dW('band')) { L.push('Your lucky sweatband! +half a heart.'); setTimeout(() => deepHeal(1), 300); }
+    if (r.mt) deepKnow(); if (m.two) { const r2 = deepHitCalc(Object.assign({}, m, { base: m.base * 1.6 }), id); B.hp -= r2.v; setTimeout(() => deepFx('hit', r2.v), 300); L.push('...and again! ' + r2.v + ' damage.'); }
+    if (m.weak) { B.st.weak = 1; L.push(dName() + ' wobbles off balance.'); }
+    if (m.dodge) { B.st.dodge = 1; L.push('You\'re light on your feet.'); } };
+  if (m.base) { deepFx('lunge'); hits(); }
+  else if (m.read && !B.C.weak.length) { sfx('key'); L.push('READ UP! ' + B.C.name.replace('SIR SANDBAG', 'Sir Sandbag') + ' has no weak spot. He\'s just a sack. A very brave sack.'); }
+  else if (m.read) { B.st.read = 1; sfx('key'); deepKnow(1); L.push('READ UP! Weak to: ' + B.C.weak.map(w => DTAG[w]).join(' and ') + '. Strong against: ' + B.C.strong.map(w => DTAG[w]).join(' and ') + '.', 'You spot a weak point, too. Your next hit does extra.'); }
+  else if (m.guard) { B.st.guard = Lv('DIS') >= 15 ? .25 : .5; sfx('ok'); L.push('GUARD! You brace yourself.'); }
+  else if (m.focus) { B.st.focus = 1; sfx('ok'); L.push('FOCUS! Your next move does double.'); }
+  else if (m.shake) { B.st.drowsy = B.st.dusty = 0; deepHeal(1); L.push('SHAKE IT OFF! You feel clear and fresh.'); }
+  else if (m.heal) { deepHeal(m.heal + Math.floor(Lv('CHA') / 10)); L.push('DEEP BREATH... In, and out. You feel better.'); }
+  if (B.q.first && m.rest && !B.tipRest && B.hp > 0) { B.tipRest = 1; L.push('BJØRN: GOOD! Big moves need a breather after. See REST on the button?'); }
+  if (m.read && dW('glasses')) { L.push('Orvel\'s glasses help you read fast. It\'s still your turn!'); deepDrawHud(); return deepSay(L, () => { B.busy = 0; deepButtons(); B.el.querySelector('.dmsg').innerHTML = 'What will you do?'; }); }
+  deepDrawHud(); deepSay(L, () => B.hp <= 0 ? deepWin() : deepFoe());
+}
+const dName = () => DB.C.practice ? 'Sir Sandbag' : 'The ' + DB.C.name.toLowerCase().replace(/\b\w/g, c => c.toUpperCase());
+function deepWait() { const B = DB; B.busy = 1; Object.keys(B.rest).forEach(k => { if (B.rest[k] > 0) B.rest[k]--; }); B.last = null; deepSay(['You catch your breath.'], deepFoe); }
+function deepItem(id) {
+  const B = DB, d = DS(), it = DITEMS[id]; if (!d.items[id]) return; B.busy = 1; d.items[id]--; if (!d.items[id]) delete d.items[id]; save();
+  const L = ['You use ' + it.name.replace(/^ROSE'S |^ORVEL'S /, m => m) + '.'];
+  if (id === 'cookie') { const lb = dW('lunch'); deepHeal(lb ? 5 : 4); L.push(lb ? 'Warm and sweet, straight from Rose\'s lunchbox. +2 and a half hearts!' : 'Warm and sweet. +2 hearts!'); }
+  if (id === 'big') { deepHeal(99); L.push('The whole thing! Full hearts!'); }
+  if (id === 'shake') { B.st.shake = 3; sfx('lvl'); L.push('You feel STRONG! (3 turns)'); }
+  if (id === 'tea') { B.st.tea = 3; B.st.read = 1; sfx('lvl'); L.push('Your mind is sharp. Spells hit harder, and you spot a weak point!'); }
+  if (id === 'charm') { B.st.charm = 1; sfx('bellRing'); L.push('The charm rings softly. The next attack can\'t touch you.'); }
+  deepDrawHud(); deepSay(L, deepFoe);
+}
+function deepHeal(n) { const d = DS(); d.hp = Math.min(deepMaxHp(), d.hp + n); save(); sfx('heart'); deepFx('heal'); deepDrawHud(); }
+function deepFoe() {                                           // the creature's turn
+  const B = DB; if (!B) return; ['shake', 'tea', 'wall'].forEach(k => { if (B.st[k] > 0) B.st[k]--; }); const C = B.C, nm = dName(), L = [];
+  const pet = S.owned && S.owned.spirit && S.equip && S.equip.spirit && !S.petScene;
+  if (pet && !B.wind && Math.random() < .1 + Lv('DIS') * .004) { sfx('bark'); deepFx('bark'); return deepSay([C.practice ? petName() + ' barks at Sir Sandbag. He doesn\'t flinch. He\'s a sandbag.' : petName() + ' barks! ' + nm + ' flinches and loses its turn.'], deepNext); }
+  if (dW('whistle') && !B.whistle && !C.practice) { B.whistle = 1; B.wind = 0; sfx('tick'); deepFx('zz'); return deepSay(['You play Pip\'s tin whistle. ' + nm + ' can\'t help it: it dances instead of attacking!'], deepNext); }
+  const weak = B.st.weak ? .5 : 1; B.st.weak = 0; const st0 = { drowsy: B.st.drowsy, dusty: B.st.dusty };
+  const hurt = (n, what) => {                                  // n half hearts
+    n = Math.max(1, Math.round(n * weak));
+    if (B.st.charm) { B.st.charm = 0; L.push(what + ' The bell charm rings. No damage!'); return; }
+    if (B.st.dodge) { B.st.dodge = 0; L.push(what + ' You step aside!'); return; }
+    if (B.st.guard) { n = Math.max(1, Math.round(n * B.st.guard)); B.st.guard = 0; L.push(what + ' Your guard takes most of it.'); } else L.push(what);
+    const d = DS(); if (d.hp - n <= 0 && dW('patch') && !B.patch) { B.patch = 1; d.hp = 1; L.push('Sir Sandbag\'s patch! You hang on with half a heart.'); } else d.hp = Math.max(0, d.hp - n); deepFx('ouch'); deepDrawHud();
+    if (d.hp <= 2 && d.hp > 0 && d.moves.includes('wind') && !B.wind2) { B.wind2 = 1; d.hp += 2; L.push('SECOND WIND! Rose\'s words come back to you. +1 heart.'); setTimeout(() => deepFx('heal'), 500); }
+    if (d.hp <= 0 && d.moves.includes('wind') && !B.wind2) { B.wind2 = 1; d.hp = 2; L.push('SECOND WIND! You get back up. +1 heart.'); }
+    save();
+  };
+  const r = Math.random(), a = B.atk;
+  if (B.kind === 'sandbag') {                                  // Bjørn shoves him into you now and then; he can't knock you out
+    if (!B.shoved || r < .5) { const first = !B.shoved; B.shoved = 1; deepFx('foe'); const d = DS(); L.push('Bjørn gives Sir Sandbag a shove. He wobbles into you!'); if (d.hp > 1) { d.hp--; deepFx('ouch'); deepDrawHud(); }
+      if (first && B.q.first) L.push('BJØRN: Those are your hearts. Lose them all down there and you\'re out of the fight.', 'BJØRN: Real life is what fills them back up. Train, learn, be kind, show up. Then come back stronger.'); }
+    else L.push(['Sir Sandbag stares at you. He doesn\'t blink. He can\'t.', 'Sir Sandbag sways gently in the breeze.', 'Sir Sandbag looks grumpy. He always looks grumpy.'][Math.floor(r * 3) % 3]);
+  }
+  if (B.kind === 'lump') { if (r < .62 || B.hp >= B.max) { deepFx('foe'); hurt(a, nm + ' flops on you!'); } else { B.hp = Math.min(B.max, B.hp + 5); deepFx('zz'); L.push(nm + ' takes a little nap. It looks a bit better.'); } }
+  if (B.kind === 'bat') { if (r < .45 && !B.st.drowsy) { B.st.drowsy = 1; sfx('lullaby'); deepFx('zz'); L.push(nm + ' hums a lullaby... You feel drowsy.'); } else { deepFx('foe'); hurt(a + 1, nm + ' nips you!'); } }
+  if (B.kind === 'mites') { if (r < .3 && !B.st.dusty) { B.st.dusty = 1; deepFx('dust'); L.push(nm + ' kick up a dust cloud. It\'s hard to see!'); } else { let n = 0; for (let i = 0; i < 3; i++) if (Math.random() < .5) n++; if (n) { deepFx('foe'); hurt(n * a, nm + ' swarm you! (' + n + ' of 3 got you)'); } else L.push(nm + ' swarm around you... and miss!'); } }
+  if (B.kind === 'golem') {
+    if (B.wind) { B.wind = 0; deepFx('slam'); hurt(a + 1, nm + ' SITS DOWN ON YOU! Oof!'); }
+    else if (r < .45) { B.wind = 1; L.push(nm + ' is getting up... Brace yourself!'); }
+    else if (r < .7 && !(B.st.wall > 0)) { B.st.wall = 2; L.push(nm + ' fluffs its cushions. Your hits do half for 2 turns.'); }
+    else if (!B.st.drowsy) { B.st.drowsy = 1; deepFx('zz'); L.push(nm + ' lets out a HUGE yawn. You feel drowsy...'); }
+    else { deepFx('foe'); hurt(a, nm + ' bumps you with an armrest!'); }
+  }
+  if (dW('vest') && !B.vest && ((B.st.drowsy && !st0.drowsy) || (B.st.dusty && !st0.dusty))) { B.vest = 1; B.st.drowsy = st0.drowsy; B.st.dusty = st0.dusty; L.push('...but your padded vest shrugs it off!'); }
+  deepSay(L, deepNext);
+}
+function deepNext() { const B = DB; if (!B) return; if (DS().hp <= 0) return deepLose(); B.busy = 0; B.turn++; deepButtons(); DB.el.querySelector('.dmsg').innerHTML = B.wind ? 'It\'s about to sit on you! What will you do?' : 'What will you do?'; }
+function deepInputReset() { if (!WR) return; WR.joy = null; WR.keys = {}; if (WR.p) WR.p.moving = 0; const j = document.getElementById('wjoy'); if (j) j.hidden = true; }   // no stuck finger or key after a battle or scene
+addEventListener('blur', () => { if (typeof WR !== 'undefined' && WR) deepInputReset(); }); document.addEventListener('visibilitychange', () => { if (document.hidden && typeof WR !== 'undefined' && WR) deepInputReset(); });
+function deepClose(after) { const B = DB; if (!B) return; deepInputReset(); cancelAnimationFrame(B.raf); B.el.remove(); musicFor(WR.cur); if (B.hp0 != null) { DS().hp = B.hp0; save(); } DB = null; WR.battle = 0; WR.busy = 0; WR.grace = performance.now() + 1500; if (after) after(); }
+function deepRun() { if (!DB || DB.busy) return; sfx('undo'); const q = DB.q; if (DB.C.practice) return deepSay(['You step back. Sir Sandbag lets you go.'], () => deepClose());
+  deepSay(['You back away into the dark. Nothing lost.'], () => deepClose(() => { const p = WR.p; WR.grace = performance.now() + 3500; const dx = p.x - (q.x + .5), dy = p.y - (q.y + .6), L = Math.hypot(dx, dy) || 1; const nx = p.x + dx / L * 1.2, ny = p.y + dy / L * 1.2; if (!blocked(WR.maps.deep, nx, ny)) { p.x = nx; p.y = ny; } })); }
+function deepWin() {
+  if (DB.C.practice) return sandbagWin();
+  const B = DB, d = DS(), f = B.f; deepFx('win'); sfx('gear');
+  d.shards = (d.shards || 0) + B.C.shards; (d.clear[f] = d.clear[f] || []).push(B.q.i); if (B.C.boss) { d.beat[B.kind] = 1; d.cp = Math.min(DEEP_MAX, Math.max(d.cp, f + 1)); }
+  save(); const M = WR.maps.deep; M.props = M.props.filter(q => q !== B.q);
+  const L = ['The ' + B.C.name.toLowerCase().replace(/\b\w/g, c => c.toUpperCase()) + ' fades back into grey mist.', '+' + B.C.shards + ' GLOOM SHARD' + (B.C.shards > 1 ? 'S' : '') + '  (' + d.shards + ' in all)'];
+  deepSay(L, () => deepClose(() => {
+    if (B.C.boss) dialog(null, ['The Couch Golem crumbles into a pile of grey shards. Depth 1 is clear!', 'Below, thick gloom still blocks the way. (Depth 2 comes in a later update.)', 'From now on, the stairs in Bjørn\'s cave bring you back here.']);
+    else if (deepClear()) { sfx('key'); dialog(null, ['The floor is clear. The stairs down are open!']); }
+    worldHud();
+  }));
+}
+function deepLose() {
+  const B = DB, d = DS(); sfx('undo');
+  deepSay(['Your hearts are empty... Everything goes grey.'], () => deepClose(() => {
+    d.hp = 2; d.at = d.cp; Object.keys(d.clear).forEach(f => { if (+f >= d.cp && !(f == DEEP_MAX && d.beat.golem)) delete d.clear[f]; }); save();
+    const cv = WR.cv; cv.style.opacity = 0; setTimeout(() => { WR.cur = 'cave'; WR.p.x = 5.5; WR.p.y = 2.6; WR.spirit = { x: 4.9, y: 2.6 }; WR.trail = []; musicFor('cave'); worldEntities(); worldHud(); cv.style.opacity = 1;
+      dialog('bjorn', ['Easy there, kid. I found you at the bottom of the stairs and dragged you out.', 'Nothing lost but a bit of pride. Rest up. Real life will put you back on your feet.']); }, 400);
+  }));
+}
+// ---- drawing the battle stage
+function deepFx(k, n, spell) { if (!DB) return; DB.fx.push({ k, n, spell, t: performance.now() }); if (k === 'hit') sfx(spell ? 'key' : 'hammer'); if (k === 'ouch' || k === 'slam') sfx('knock'); }
+function deepScene(now) {
+  const B = DB; if (!B) return; const cv = B.cv, cw = 130, ch = 150; if (cv.width !== cw) { cv.width = cw; cv.height = ch; }
+  const g = cv.getContext('2d'); g.imageSmoothingEnabled = false;
+  if (!B.bg && B.C.practice) { const c = document.createElement('canvas'); c.width = cw; c.height = ch; const b = c.getContext('2d');
+    b.fillStyle = '#8fc6e8'; b.fillRect(0, 0, cw, 40);
+    const wall = matSprite(cw, 46, a => { for (let x = 0; x < cw; x += 9) a.rect(x, 0, 8, 46, 'pl'); a.rect(0, 0, cw, 4, 'bm'); }, { pl: ['#8a5a32', '#a8703f', '#6a4024'], bm: ['#5a3820', '#7a4c2a', '#3b2416'] }, { noOutline: 1 });
+    b.drawImage(wall, 0, 28);
+    const grass = matSprite(cw, 80, a => { a.rect(0, 0, cw, 80, 'gr'); for (let i = 0; i < 70; i++) a.rect(hsh(i, 1, 9) % cw, 3 + hsh(i, 2, 9) % 74, 1, 2, 'tf'); a.rect(0, 0, cw, 4, 'pa'); }, { gr: ['#5ea84a', '#78c060', '#47883a'], tf: ['#3f7a30', '#3f7a30', '#3f7a30'], pa: ['#c9a76b', '#dcc08a', '#a8875a'] }, { noOutline: 1 });
+    b.drawImage(grass, 0, 70); const rk = typeof propCanvas === 'function' ? propCanvas({ type: 'rack' }) : null; if (rk && rk.c) { b.drawImage(rk.c, 8, 72 - rk.c.height); b.drawImage(rk.c, 100, 72 - rk.c.height); }
+    const gr = b.createRadialGradient(65, 120, 4, 65, 120, 90); gr.addColorStop(0, 'rgba(255,250,220,.12)'); gr.addColorStop(1, 'rgba(0,0,0,.18)'); b.fillStyle = gr; b.fillRect(0, 0, cw, ch); B.bg = c; }
+  if (!B.bg) { const c = document.createElement('canvas'); c.width = cw; c.height = ch; const b = c.getContext('2d');
+    const wall = matSprite(cw, 70, a => { for (let y = 0; y < 70; y += 10) for (let x = -((y / 10) % 2) * 8; x < cw; x += 16) a.rect(x + 1, y + 1, 14, 8, 'r' + (hsh(x, y, 4) % 2)); }, { r0: ['#2e2836', '#3a3344', '#201c26'], r1: ['#332c3c', '#40384a', '#241f2a'] }, { noOutline: 1 });
+    b.fillStyle = '#16121c'; b.fillRect(0, 0, cw, ch); b.drawImage(wall, 0, 0);
+    const floor = matSprite(cw, 80, a => { a.rect(0, 0, cw, 80, 'f'); for (let i = 0; i < 60; i++) a.rect(hsh(i, 1, 7) % cw, 4 + hsh(i, 2, 7) % 74, 3 + hsh(i, 3, 7) % 5, 1, 'p'); }, { f: ['#3a3444', '#4a4356', '#2a2532'], p: ['#2c2734', '#2c2734', '#2c2734'] }, { noOutline: 1 });
+    b.drawImage(floor, 0, 70); const cr = propCanvas({ type: 'crystal' }).c, st = propCanvas({ type: 'stalag' }).c;
+    b.drawImage(cr, 4, 58); b.drawImage(cr, 116, 62); b.drawImage(st, 52, 50);
+    const gr = b.createRadialGradient(65, 120, 4, 65, 120, 80); gr.addColorStop(0, 'rgba(255,240,210,.10)'); gr.addColorStop(1, 'rgba(0,0,0,.45)'); b.fillStyle = gr; b.fillRect(0, 0, cw, ch); B.bg = c; }
+  g.drawImage(B.bg, 0, 0);
+  const t = now - B.t0, fxs = B.fx = B.fx.filter(f => now - f.t < 1700), age = k => { const f = fxs.filter(f => f.k === k).pop(); return f ? (now - f.t) / 1000 : 9; };
+  const shadow = (x, w) => { g.fillStyle = 'rgba(0,0,0,.35)'; g.beginPath(); g.ellipse(x, 126, w, 3, 0, 0, 7); g.fill(); };
+  // you (and your pup)
+  const lu = age('lunge'), hx = 34 + (lu < .45 ? Math.round(Math.sin(lu / .45 * Math.PI) * 16) : 0), ou = age('ouch') < .4 || age('slam') < .4;
+  const hero = WR.hero || heroCanvas(); shadow(hx, 11); if (!(ou && Math.floor(now / 70) % 2)) g.drawImage(hero, hx - Math.floor(hero.width / 2), 126 - hero.height + (Math.floor(t / 600) % 2));
+  if (S.owned && S.owned.spirit && S.equip && S.equip.spirit && !S.petScene) { const pc = spiritCanvas(Math.min(3, tierOf('DIS') + 1)), bk = age('bark') < .5; shadow(13, 6); g.drawImage(pc, 13 - Math.floor(pc.width / 2) + (bk ? 3 : 0), 127 - pc.height - (bk ? 2 : 0)); }
+  // the creature
+  const mob = creatureCanvas(B.kind), win = age('win'), fo = age('foe'), sl = age('slam'), mx = (B.kind === 'golem' ? 94 : B.C.practice ? 84 : 96) - (fo < .45 ? Math.round(Math.sin(fo / .45 * Math.PI) * 16) : 0) - (sl < .6 ? Math.round(Math.sin(sl / .6 * Math.PI) * 30) : 0);
+  if (B.C.practice) { const bj = npcCanvas('bjorn'), sv = fo < .45 ? Math.round(Math.sin(fo / .45 * Math.PI) * 8) : 0; shadow(116 - sv, 10); g.drawImage(bj, 116 - sv - Math.floor(bj.width / 2), 126 - bj.height + (Math.floor(t / 700) % 2)); }   // Bjørn coaching from the side
+  const hit = age('hit'), sh = hit < .4 ? Math.round(Math.sin(now / 20) * 2) : 0, by = (B.kind === 'bat' ? 108 + Math.round(Math.sin(t / 300) * 3) : 126) - mob.height - (sl < .6 ? Math.round(Math.sin(sl / .6 * Math.PI) * 18) : 0) + (B.kind === 'lump' ? Math.round(Math.sin(t / 700)) : 0);
+  if (B.kind === 'sandbag' && (win < 9 || B.down)) { B.down = 1; const k = Math.min(1, (win < 9 ? win : 1) / .7), an = k * 1.35; shadow(mx, mob.width / 2.6); g.save(); g.translate(mx - 6, 126); g.rotate(-an); g.drawImage(mob, -mob.width / 2 + 6, -mob.height); g.restore();
+    if (win < 1.6 && win > .6) { g.fillStyle = '#d8bc84'; for (let i = 0; i < 6; i++) g.fillRect(mx - 10 + (i % 3) * 2, 118 + ((win * 30 + i * 4) % 8), 1, 1); } }
+  else if (win < 9 && win > 1.1) { } else { if (win < 1.1) g.globalAlpha = Math.max(0, 1 - win); shadow(mx, mob.width / 2.6); if (!(hit < .4 && Math.floor(now / 70) % 2)) g.drawImage(mob, mx - Math.floor(mob.width / 2) + sh, by); g.globalAlpha = 1;
+    if (win < 1.1) { g.fillStyle = 'rgba(200,190,215,' + (1 - win) + ')'; for (let i = 0; i < 10; i++) g.fillRect(mx - 14 + (i * 7) % 28, by + mob.height - win * 50 - (i * 13) % 20, 2, 2); } }
+  if (B.kind === 'lump' && !(win < 1.1) || age('zz') < 1.2) { g.fillStyle = '#c9a6ff'; g.font = '7px "Press Start 2P"'; const z = (t / 1000) % 2; g.globalAlpha = .4 + .6 * Math.abs(Math.sin(t / 900)); g.fillText('z', mx + 10, by - 2 - z * 3); g.fillText('z', mx + 15, by - 8 - z * 3); g.globalAlpha = 1; }
+  if (B.st.wall > 0) { g.strokeStyle = 'rgba(201,166,255,.6)'; g.lineWidth = 1; g.strokeRect(mx - mob.width / 2 - 3, by - 3, mob.width + 6, mob.height + 6); }
+  if (age('dust') < 1) { g.fillStyle = 'rgba(190,180,170,' + (1 - age('dust')) * .6 + ')'; for (let i = 0; i < 16; i++) g.fillRect(20 + (i * 11) % 30 + Math.sin(now / 200 + i) * 3, 85 + (i * 7) % 35, 3, 3); }
+  // floating numbers and sparkles
+  fxs.forEach(f => { const a = (now - f.t) / 1000;
+    if (f.k === 'hit' && a < 1.4) { g.font = '10px "Press Start 2P"'; g.textAlign = 'center'; g.globalAlpha = Math.max(0, 1 - a * .65); g.fillStyle = '#2a1620'; g.fillText('-' + f.n, mx + 1, by - 3 - a * 12); g.fillStyle = f.spell ? '#9fd8ff' : '#ffe08a'; g.fillText('-' + f.n, mx, by - 4 - a * 12); g.globalAlpha = 1; g.textAlign = 'left';
+      if (f.spell && a < .4) { g.fillStyle = '#d9f6ff'; for (let i = 0; i < 8; i++) { const r = a * 40, an = i / 8 * 6.28; g.fillRect(mx + Math.cos(an) * r, by + mob.height / 2 + Math.sin(an) * r, 2, 2); } } }
+    if (f.k === 'heal' && a < 1) { g.fillStyle = 'rgba(240,106,140,' + (1 - a) + ')'; for (let i = 0; i < 5; i++) { const x = hx - 10 + i * 5, y = 100 - a * 30 - (i % 2) * 6; g.fillRect(x, y, 2, 2); g.fillRect(x - 1, y + 1, 4, 1); } }
+  });
+  B.raf = requestAnimationFrame(deepScene);
+}
+// ---- the story (DJ approved 2026-11-28): Bjørn's news, Sir Sandbag's lesson, the keepers teach their moves, the shard bench
+// Save: DS().story 0 = nothing yet, 2 = Sir Sandbag beaten and the crack is open; DS().bench = 1 after the shard scene.
+// Every scene saves only at its very end, so closing the app halfway lets it play again.
+const SANDBAG = { x: 32, y: 13 }, ANVIL = { x: 28, y: 13 };
+const dStory = () => DS().story || 0;
+const deepIntroReady = () => wq('bjorn') === 3 && !dStory() && mgS('bjorn').last !== day();   // the day after you bring back the dumbbell
+const DK3 = ['orvel', 'rose', 'kai'], dVisited = () => DS().visit || (DS().visit = {});   // story 1 = Sir Sandbag beaten, go see the other keepers; 2 = the Deep is open
+const deepAllSeen = () => DK3.every(k => dVisited()[k]);
+const DFIRST = { orvel: 'spark', rose: 'breath', kai: 'guard' };
+const DLOW = {                                                   // you came to learn, but that stat isn't high enough for their first move
+  orvel: n => ['Bjørn told me about the crack. Fascinating. Dreadful, but fascinating.', 'I would love to teach you a spell. But a spell needs a sharp mind behind it, and yours isn\'t quite sharp enough.', 'Keep learning. Read, study, try new things. When your Intellect reaches ' + n + ', come back and I\'ll teach you your first spell.'],
+  rose: n => ['Oh, sweetheart. Bjørn is sending you down THERE?', 'I have something to teach you, but your heart needs to grow a little first.', 'Be kind, call someone, help someone out. When your Heart reaches ' + n + ', come and find me. I\'ll be right here.'],
+  kai: n => ['Bjørn sent you. Good.', 'But your Discipline is not strong enough to learn from me. Not yet.', 'Train it. Show up, every day. When your Discipline reaches ' + n + ', your first lesson with me will be waiting.']
+};
+function deepTeach(who) { if (dStory() < 1 || wq(who) !== 3) return []; const d = DS(); return DM_ORDER.filter(id => DMOVES[id].who === who && !d.moves.includes(id) && Lv(DMOVES[id].st) >= DMOVES[id].lv); }
+const deepKeeperDue = who => dStory() === 1 && DK3.includes(who) && !dVisited()[who];
+const deepReadyToOpen = () => dStory() === 1 && deepAllSeen();
+const deepShardReady = () => dStory() >= 2 && !DS().bench && (DS().shards || 0) > 0 && wq('orvel') === 3;
+function deepMark(id) { return (id === 'bjorn' && (deepIntroReady() || deepShardReady() || deepReadyToOpen())) || deepKeeperDue(id) || (KEEPER[id] && deepTeach(id).length > 0); }
+function deepTalk(id) {                                         // true when the Deep's story takes this talk
+  if (id === 'bjorn' && deepIntroReady()) { deepIntro(); return true; }
+  if (id === 'bjorn' && deepReadyToOpen()) { deepOpenTalk(); return true; }
+  if (deepKeeperDue(id)) { keeperVisit(id); return true; }
+  if (id === 'bjorn' && dStory() === 1 && DS().nag !== dn()) { DS().nag = dn(); save(); const left = DK3.filter(k => !dVisited()[k]).map(k => KEEPER[k]); dialog('bjorn', ['Not so fast, friend! Go see ' + (left.length > 1 ? left.slice(0, -1).join(', ') + ' and ' + left[left.length - 1] : left[0]) + ' first.', 'You\'re not going down there with just MY moves.']); return true; }
+  if (id === 'bjorn' && deepShardReady()) { shardScene(); return true; }
+  if (KEEPER[id] && deepTeach(id).length) { teachTalk(id); return true; }
+  const d = DS(); if (id === 'bjorn' && dStory() >= 2 && !d.bench && d.shards > 0 && d.benchHint !== dn()) { d.benchHint = dn(); save(); dialog('bjorn', ['Shards, huh? Cold little things. Can\'t make sense of them on my own.', 'Orvel\'s the brains around here.']); return true; }
+  return false;
+}
+function deepLearnIds(ids) { const d = DS(); ids.forEach(id => { if (d.moves.includes(id)) return; d.moves.push(id); if (!DMOVES[id].passive && d.load.length < 4) d.load.push(id); }); save(); worldHud(); }
+const DTEACH = {
+  step: ['Light feet, friend! Hit and get OUT of the way!'], swing: ['From the hips! Let the weight do the work!'], spike: ['Jump, reach, SMASH! Just like on the beach!'], onetwo: ['One for you, two for the Gloom!'], burpee: ['Everyone hates burpees. That\'s what makes them DANGEROUS.'],
+  spark: ['Bjørn told me about the crack. Fascinating. Dreadful, but fascinating.', 'The Gloom is a kind of magic, you see. A lazy one. And lazy magic can\'t stand a bright idea.', 'Hold out your hand. Think of the last thing you learned... and let it SPARK.'],
+  readup: ['Before you fight anything, read it. Every creature has a weak spot. Even the scary ones. Especially the scary ones.'],
+  flash: ['You\'ve read so much, you practically glow. Let\'s point that glow at something.'],
+  breath: ['Oh, sweetheart. Bjørn is sending you down THERE? Then you\'re taking this with you.', 'When it all gets to be too much, stop. Take one deep breath. In... and out.', 'It won\'t win the fight for you. But it\'ll keep you in it.'],
+  wind: ['When you\'re down to your last heart, remember there\'s a whole village up here cheering for you.'],
+  guard: ['The Gloom does not hit hard. It hits often. Until you stop getting up.', 'So we learn to stand. Feet wide. Breathe. Let it come.'],
+  focus: ['One thing at a time, done fully. That is focus.'],
+  shake: ['A drowsy mind clears like the river. Shake it off.']
+};
+function teachTalk(who, pre) { const ids = deepTeach(who); let L = (pre || []).slice(); ids.forEach(id => { L = L.concat(DTEACH[id] || []); }); dialog(who, L, () => trainMoment(who, ids, () => { deepLearnIds(ids); moveCard(ids, null); })); }
+// you really train it: a fade, the keeper's sound, and a line about practicing, before the NEW MOVE card
+const DPRAC = { bjorn: 'You lift, step and swing with Bjørn until your arms shake.', orvel: 'You practice with Orvel until little sparks crackle from your fingers.', rose: 'You sit with Rose and breathe, in and out, until it comes easily.', kai: 'You stand with Kai, feet wide, until nothing can push you over.' };
+const DPSFX = { bjorn: 'hammer', orvel: 'key', rose: 'heart', kai: 'bellRing' };
+function trainMoment(who, ids, then) {
+  const wv = document.getElementById('wv'), fade = document.createElement('div'); fade.className = 'wfade'; wv.appendChild(fade); WR.busy = 1;
+  requestAnimationFrame(() => fade.classList.add('on'));
+  setTimeout(() => { sfx(DPSFX[who]); setTimeout(() => sfx(DPSFX[who]), 450); setTimeout(() => { fade.classList.remove('on'); setTimeout(() => { fade.remove(); WR.busy = 0; dialog(null, [DPRAC[who]], then); }, 700); }, 1300); }, 700);
+}
+// story 1: Bjørn sent you to Orvel, Rose and Kai. Each one teaches you their first move, or tells you what to train first
+function keeperVisit(who) {
+  const m = DMOVES[DFIRST[who]], done = () => { dVisited()[who] = 1; save(); worldHud(); worldEntities(); };
+  if (wq(who) !== 3) { done(); return dialog(who, ['Bjørn told me about the crack. I\'ll teach you what I can, but help me with my own little problem first.'], () => talkInner(who)); }
+  if (Lv(m.st) < m.lv) { done(); return dialog(who, DLOW[who](m.lv)); }
+  done(); teachTalk(who);
+}
+function deepOpenTalk() {
+  dialog('bjorn', ['You saw them all? HA! Now you\'re ready.', 'One more thing. Down there, you can only bring FOUR moves into a fight. Pick the four that fit the job.', 'Some creatures hate spells, some hate big hits. Swap your moves around when you learn what works.'], () => {
+    loadoutCard(true, () => {
+      DS().story = 2; DS().crack = 0; save(); worldEntities(); worldHud(); sfx('key');
+      dialog('bjorn', ['Good choices! You can change them every time you take the stairs down. And down there, tap GET READY in the corner.', 'The crack in the cave is waiting. Stairs and all. Go show the Gloom who trains in this village!'],
+        () => dialog(null, ['The Deep is open! Find the crack at the back of Bjørn\'s cave.']));
+    });
+  });
+}
+
+// scene 1: something under the gym
+function deepIntro() {
+  dialog('bjorn', ['Friend! Got a minute? Something\'s been bugging me.', 'I was down in the cave last night, swinging my old pickaxe. Best full-body workout there is!', 'But it was COLD down there. Cold like an empty house.', 'There\'s a crack in the back wall that wasn\'t there before. Grey mist is curling out of it.'],
+    () => dialog('me', ['Grey mist? Like the Gloom?'],
+      () => dialog('bjorn', ['That\'s what worries me. The Gloom doesn\'t just spread out in the open. It sinks. Down into the dark, where nobody goes.', 'And something is moving down there. I heard it. Grumbling. Yawning.', 'Nobody lets the Gloom nap under MY gym. But I\'m not sending you down there untrained, either.', 'Meet Sir Sandbag. He\'ll teach you how to fight!'], null,
+        [{ label: 'LET\'S TRAIN!', fn: sandbagScene }])));
+}
+function deepBars(on) {
+  const wv = document.getElementById('wv');
+  if (on) { ['top', 'bot'].forEach(k => { const d = document.createElement('div'); d.className = 'cbar ' + k; wv.appendChild(d); requestAnimationFrame(() => d.classList.add('on')); }); document.body.classList.add('cine'); return; }
+  document.querySelectorAll('#wv .cbar, #wv .wfade').forEach(d => { d.classList.remove('on'); setTimeout(() => d.remove(), 700); }); document.body.classList.remove('cine');
+}
+function deepCineEnd(c) { deepBars(0); deepInputReset(); if (WR.cine === c) { WR.cine = null; WR.busy = 0; } worldEntities(); worldHud(); }
+// scene 2: Bjørn drags Sir Sandbag out in front of the gym, teaches Heavy Lift, then a practice battle
+function sandbagScene() {
+  const wv = document.getElementById('wv'), p = WR.p; WR.busy = 1; p.moving = 0;
+  const A = { bjorn: { id: 'bjorn', x: 30, y: 15 } }, c = WR.cine = { t0: performance.now(), gloom: 0, cam: { x: p.x, y: p.y }, actors: [A.bjorn], A, hide: ['bjorn'] }, wait = (ms, fn) => setTimeout(() => { if (WR && WR.cine === c) fn(); }, ms);
+  deepBars(1); const fade = document.createElement('div'); fade.className = 'wfade'; wv.appendChild(fade); requestAnimationFrame(() => fade.classList.add('on'));
+  wait(800, () => {
+    WR.sbOut = 1; worldEntities(); Object.assign(p, { x: 31.5, y: 15.6, dir: 0 }); WR.spirit = { x: 30.6, y: 16.2 }; WR.trail = []; A.bjorn.x = 33.2; A.bjorn.y = 13.4; c.cam = { x: 31.8, y: 14.2 };
+    sfx('puff'); fade.classList.remove('on');
+    wait(900, () => dialog(null, ['Bjørn drags an old sack dummy out in front of the gym. It has a grumpy face painted on, and a patch on its belly.'],
+      () => dialog('bjorn', ['Sir Sandbag has taken more hits than anyone in Hearthsvale. Never once complained.', 'Down there, you fight with what you build up here. Your Heart keeps you standing. Strength hits. Intellect casts. Discipline keeps you steady.', 'Every keeper has something to teach you. I\'ll go first. HEAVY LIFT! Plant your feet, lift with your legs, and SWING!'], () => {
+        const ids = DM_ORDER.filter(id => DMOVES[id].who === 'bjorn' && Lv('STR') >= DMOVES[id].lv); deepLearnIds(ids);
+        moveCard(ids, () => { deepCineEnd(c); setTimeout(() => deepBattle({ kind: 'sandbag', first: 1 }), 500); });
+      })));
+  });
+}
+function sandbagWin() {
+  const B = DB; deepFx('win'); sfx('gear');
+  deepSay(['Sir Sandbag tips over. A little sand trickles out.'], () => deepClose(() => {
+    if (!B.q.first || dStory() >= 1) return dialog('bjorn', ['HA! Down he goes. Again any time, friend!']);
+    dialog('bjorn', ['HA! He\'ll live.', 'But you\'re not going down there with just MY moves. Orvel, Rose and Kai each know something I don\'t.', 'Go and learn from them. Then come back to me.', 'QUEST: Learn from Orvel, Rose and Kai'], () => {
+      DS().story = 1; dVisited(); save(); worldEntities(); worldHud();
+      dialog(null, ['Sir Sandbag stays by the gym. Tap him any time to practice.']);
+    });
+  }));
+}
+function sandbagTalk() {
+  dialog(null, ['Sir Sandbag. A grumpy painted face, a patch on his belly. He has never once complained.'], null,
+    [{ label: 'PRACTICE', fn: () => deepBattle({ kind: 'sandbag' }) }, { label: 'NOT NOW', fn: () => {} }]);
+}
+// scene 4: Bjørn tries to smash a shard, Orvel turns it into brightstone, and the shard bench opens
+function shardScene() {
+  const p = WR.p; WR.busy = 1; p.moving = 0;
+  const A = { bjorn: { id: 'bjorn', x: 30, y: 15 }, orvel: { id: 'orvel', x: 21.5, y: 16.4 } };
+  const c = WR.cine = { t0: performance.now(), gloom: 0, cam: { x: p.x, y: p.y }, actors: [A.bjorn], A, hide: ['bjorn', 'orvel'], anv: null }, wait = (ms, fn) => setTimeout(() => { if (WR && WR.cine === c) fn(); }, ms);
+  deepBars(1); c.pan = { a: { x: c.cam.x, y: c.cam.y }, b: { x: 28.6, y: 14.2 }, t0: performance.now(), ms: 1400 };
+  A.bjorn.to = { x: 29.2, y: 13.9, sp: 2 }; c.me = { x: 28.5, y: 15.5, sp: 2.2, dir: 0 };
+  const crack = then => { c.anv = { k: 'split', t: performance.now() }; sfx('hammer'); worldShake(); A.bjorn.ham = performance.now(); for (let i = 0; i < 5; i++) (WR.dust = WR.dust || []).push({ x: ANVIL.x + .5 + (Math.random() - .5), y: ANVIL.y + .3, t: Math.random() * .05, s: .8, life: .5 }); wait(900, then); };
+  const s5 = () => dialog('bjorn', ['...Huh. That\'s never happened with a rock before.', 'Hit it harder? No. I\'ve got a feeling this is a job for brains, not muscles. ORVEL!'], () => {
+    let here = 0, told = 0; const go = () => { if (here && told) orvelBit(); };
+    c.actors.push(A.orvel); A.orvel.to = { x: 27.2, y: 14.9, sp: 1.6, then: () => { here = 1; go(); } };
+    c.pan = { a: { x: c.cam.x, y: c.cam.y }, b: { x: 27.8, y: 14.6 }, t0: performance.now(), ms: 1600 };
+    wait(400, () => dialog(null, ['Orvel walks up to the gym, a cup of tea in hand.'], () => { told = 1; go(); }));
+  });
+  const s4 = () => crack(() => { c.anv = { k: 'creep', t: performance.now() }; sfx('growl'); wait(1900, () => dialog(null, ['CRACK! The shard splits in two... then the pieces slowly creep back together.'], s5)); });
+  const s3 = () => dialog('bjorn', ['So this is what\'s left of them? Let\'s see what it\'s made of.'], () => dialog(null, ['Bjørn sets the shard on his anvil and brings his hammer down...'], s4));
+  const s2 = () => { c.anv = { k: 'shard', t: performance.now() }; dialog(null, ['You hand Bjørn a gloom shard. It\'s cold, and grey mist curls off it.'], s3); };
+  wait(1500, () => dialog('bjorn', ['What\'s that rattling in your pocket? Let me see.'], s2));
+  const orvelBit = () => dialog('orvel', ['You bellowed? ...Oh. Oh my.', 'That isn\'t a stone at all. It\'s a spell. All the emptiness of the Gloom, packed tight.', 'Bjørn, crack it again. Quickly, before it closes!'],
+    () => crack(() => { c.anv = { k: 'runes', t: performance.now() }; sfx('reveal');
+      dialog(null, ['CRACK! Orvel reads the runes inside the crack and turns them around.'], () => {
+        c.anv = { k: 'bright', t: performance.now() }; sfx('tier'); const fl = document.createElement('div'); fl.className = 'fxgold'; document.body.appendChild(fl); setTimeout(() => fl.remove(), 700);
+        wait(1200, () => dialog(null, ['The grey bursts into warm gold light. A small glowing crystal sits on the anvil.'],
+          () => dialog('orvel', ['Brightstone. The emptiness, filled back up with life.'],
+            () => dialog('bjorn', ['And brightstone, my friend, makes GREAT gear. Bring us shards, and we\'ll make you something that shines down there.'], () => shardEnd(c)))));
+      });
+    }));
+}
+function shardEnd(c) {
+  const d = DS(); d.bench = 1; d.shards = Math.max(0, (d.shards || 0) - 1); save();
+  c.A.orvel.to = { x: 21.5, y: 16.4, sp: 1.6 }; c.A.orvel.fade = performance.now() + 900;
+  setTimeout(() => { deepCineEnd(c); sfx('tier'); confetti(GOLD, 70, innerWidth / 2, innerHeight * .4, 12);
+    fxCard('deepc', `<small class="tpk">NEW!</small><h3>THE SHARD BENCH</h3><div class="dpic"></div><p class="dnote">By the gym. Bring gloom shards to Bjørn and Orvel, and they turn them into brightstone cave gear.</p>`, 'AWESOME!', null);
+    const box = document.querySelector('.deepc .dpic'); if (box) { const a = deepObjCanvas('anvil'), b = brightPx(), cv = document.createElement('canvas'); cv.width = 28; cv.height = 25; const g = cv.getContext('2d'); g.drawImage(a, 2, 6); g.drawImage(b, 10, 0); box.appendChild(cv); }
+  }, 1300);
+}
+function benchTalk() {
+  if (!DS().bench) return dialog(null, ['Bjørn\'s anvil. It\'s dented from years of use.']);
+  const d = DS();
+  fxCard('deepc dgear', `<small class="tpk">THE SHARD BENCH</small><h3>CAVE GEAR</h3><p class="dcnt"></p><div class="gwear"></div><p class="dnote">Gear only works down in the Deep. Tap WEAR to put on what you own, one piece in each slot.</p><div class="glist"></div>`, 'CLOSE', null, 'click');
+  const box = document.querySelector('.dgear .glist'), cnt = document.querySelector('.dgear .dcnt'), wr = document.querySelector('.dgear .gwear');
+  const draw = () => { cnt.innerHTML = ''; cnt.appendChild(shardPx()); cnt.append(' ' + (d.shards || 0) + ' SHARD' + (d.shards === 1 ? '' : 'S'));
+    wearRow(wr);
+    box.innerHTML = G_ORDER.map(id => { const g = GEAR[id], own = dGear().includes(id), can = !own && (d.shards || 0) >= g.cost;
+      return `<div class="grow${own ? ' own' : ''}"><i data-ic="${id}"></i><div><b>${g.name}</b><small>${G_SLOTN[g.slot]} · ${g.txt}</small></div><button data-buy="${id}" ${!own && !can ? 'disabled' : ''}${dW(id) ? ' class="gon"' : ''}>${dW(id) ? 'TAKE OFF' : own ? 'WEAR' : g.cost}</button></div>`; }).join('');
+    box.querySelectorAll('i[data-ic]').forEach(el => el.appendChild(gearIconBig(el.dataset.ic)));
+    box.querySelectorAll('button[data-buy]').forEach(b => { if (!/[A-Z]/.test(b.textContent)) b.appendChild(shardPx()); }); };
+  draw();
+  box.onclick = e => { const b = e.target.closest('button[data-buy]'); if (!b || b.disabled) return; const id = b.dataset.buy, g = GEAR[id];
+    if (dGear().includes(id)) { dWear()[g.slot] = dW(id) ? null : id; save(); sfx('click'); draw(); return; }
+    if ((d.shards || 0) < g.cost) return;
+    d.shards -= g.cost; dGear().push(id); if (!dWear()[g.slot]) dWear()[g.slot] = id; save(); worldHud();
+    document.querySelector('.dgear').remove(); gearForge(id); };
+}
+function wearRow(wr) {                                          // YOU'RE WEARING: your three gear slots (shard bench and GET READY)
+  wr.innerHTML = '<small>YOU\'RE WEARING</small><div>' + G_SLOTS.map(sl => { const id = dWear()[sl]; return `<span class="gslot${id ? ' on' : ''}"><i data-ic="${id || ''}"></i><b>${G_SLOTN[sl]}</b><em>${id ? GEAR[id].name : 'Nothing'}</em></span>`; }).join('') + '</div>';
+  wr.querySelectorAll('i[data-ic]').forEach(el => { if (el.dataset.ic) el.appendChild(gearIconBig(el.dataset.ic)); });
+}
+function gearIconBig(id) { const c = gearIcon(id), b = document.createElement('canvas'); b.width = c.width * 3; b.height = c.height * 3; const g = b.getContext('2d'); g.imageSmoothingEnabled = false; g.drawImage(c, 0, 0, b.width, b.height); return b; }
+// the bench at work: Bjørn's hammer, Orvel's runes, the gold flash, then the new gear
+function gearForge(id) {
+  WR.busy = 1; sfx('hammer'); worldShake(); setTimeout(() => { sfx('hammer'); worldShake(); }, 380);
+  setTimeout(() => { sfx('reveal'); const fl = document.createElement('div'); fl.className = 'fxgold'; document.body.appendChild(fl); setTimeout(() => fl.remove(), 700); }, 900);
+  setTimeout(() => { WR.busy = 0; sfx('tier'); confetti(GOLD, 70, innerWidth / 2, innerHeight * .4, 12); const g = GEAR[id];
+    fxCard('deepc', `<small class="tpk">NEW GEAR!</small><h3>${g.name}</h3><div class="dpic"></div><p class="lbl">${G_SLOTN[g.slot]}</p><p class="dnote">${g.txt}</p>`, 'AWESOME!', null);
+    const box = document.querySelector('.deepc .dpic'); if (box) box.appendChild(gearIconBig(id)); }, 1500);
+}
+// GET READY: your moves and gear, before you go down (and from the HUD button in the Deep)
+function readyCard(go) {
+  const d = DS(); let tab = 'moves';
+  fxCard('deepc dready', `<small class="tpk">THE DEEP</small><h3>GET READY</h3><div class="gwear"></div><div class="dtabs"></div><p class="dcnt"></p><div class="dlist"></div>`, go ? 'GO DOWN' : 'DONE', () => { save(); worldHud(); WR.busy = 0; if (go) go(); }, 'click');
+  const o = document.querySelector('.dready'), tabs = o.querySelector('.dtabs'), box = o.querySelector('.dlist'), cnt = o.querySelector('.dcnt');
+  o.onclick = e => { if (e.target !== o) return; o.remove(); save(); worldHud(); WR.busy = 0; };   // tapping outside steps back off the stairs
+  if (go) WR.busy = 1;
+  tabs.innerHTML = '<button data-t="moves">MOVES</button><button data-t="gear">GEAR</button>';
+  const own = DM_ORDER.filter(id => d.moves.includes(id) && !DMOVES[id].passive);
+  const draw = () => { wearRow(o.querySelector('.gwear')); tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === tab));
+    if (tab === 'moves') { box.className = 'dlist'; cnt.textContent = 'BRINGING ' + d.load.length + ' OF 4';
+      box.innerHTML = own.map(id => { const m = DMOVES[id], on = d.load.includes(id); return `<button class="dmv dpick" aria-pressed="${on}" data-id="${id}" style="border-left-color:${STC[m.st]}"><b>${m.name}</b><small>${SHORT[m.st]} · ${m.tag}</small></button>`; }).join(''); return; }
+    box.className = 'dlist gslots'; cnt.textContent = dGear().length ? 'ONE PIECE IN EACH SLOT' : '';
+    box.innerHTML = dGear().length ? G_SLOTS.map(sl => { const mine = G_ORDER.filter(id => GEAR[id].slot === sl && dGear().includes(id));
+      return `<h4>${G_SLOTN[sl]}</h4>` + (mine.length ? mine.map(id => `<button class="dmv dpick gpick" aria-pressed="${dWear()[sl] === id}" data-g="${id}"><i data-ic="${id}"></i><span><b>${GEAR[id].name}</b><small>${GEAR[id].txt}</small></span></button>`).join('') : '<p class="dnote">Nothing yet.</p>'); }).join('')
+      : '<p class="dnote">No gear yet. Bring gloom shards to the shard bench by the gym, and Bjørn and Orvel will make you some.</p>';
+    box.querySelectorAll('i[data-ic]').forEach(el => el.appendChild(gearIcon(el.dataset.ic))); };
+  draw();
+  tabs.onclick = e => { const b = e.target.closest('button'); if (!b) return; tab = b.dataset.t; sfx('click'); draw(); };
+  box.onclick = e => { const b = e.target.closest('.dpick'); if (!b) return;
+    if (b.dataset.g) { const id = b.dataset.g, sl = GEAR[id].slot; dWear()[sl] = dWear()[sl] === id ? null : id; if (DB == null) deepHp(); }
+    else { const id = b.dataset.id, i = d.load.indexOf(id); if (i >= 0) { if (d.load.length > 1) d.load.splice(i, 1); } else if (d.load.length < 4) d.load.push(id); else { toast('Take one out first (4 max)'); return; } }
+    sfx('click'); draw(); };
+}
+// the shard on the anvil: whole, split, creeping back, runes, then brightstone
+// a sign over Bjørn's anvil once the shard bench is open, so you know to go there
+function deepAnvilMark(g, tnow) {
+  if (WR.cine || WR.cur !== 'village' || !DS().bench) return; 
+  const x = ANVIL.x * WT + 8, y = ANVIL.y * WT - 3, bob = Math.round(Math.sin(tnow / 320) * 1.5);
+  const glow = () => { const gl = .5 + .25 * Math.sin(tnow / 300), gr = g.createRadialGradient(x, y + 8, 2, x, y + 8, 26); gr.addColorStop(0, `rgba(255,214,110,${gl})`); gr.addColorStop(1, 'rgba(255,214,110,0)'); g.fillStyle = gr; g.fillRect(x - 28, y - 20, 56, 56);
+    g.fillStyle = '#fff1a8'; for (let i = 0; i < 6; i++) { const ph = ((tnow / 1400) + i / 6) % 1; g.globalAlpha = 1 - ph; g.fillRect(Math.round(x - 12 + i * 5 + Math.sin(tnow / 400 + i) * 2), Math.round(y + 8 - ph * 22), 2, 2); } g.globalAlpha = 1; };
+  const pill = (top) => { const n = String(DS().shards || 0), sh = shardPx(); g.font = "7px 'Press Start 2P', monospace"; g.textAlign = 'left'; const tw = Math.ceil(g.measureText(n).width), w = sh.width + 4 + tw + 6, px = Math.round(x - w / 2), py = top + bob;
+    g.fillStyle = '#1f1a27'; g.fillRect(px - 1, py - 1, w + 2, 13); g.fillStyle = '#3a3346'; g.fillRect(px, py, w, 11); g.fillStyle = '#1f1a27'; g.fillRect(x - 1, py + 11, 3, 2); g.fillRect(x, py + 13, 1, 1);
+    g.drawImage(sh, px + 3, py + 1); g.fillStyle = '#fffaf0'; g.fillText(n, px + 3 + sh.width + 3, py + 9); };
+  glow(); pill(y - 16);
+}
+function deepDrawFx(g, tnow) {
+  const c = WR.cine; if (!c || !c.anv) return deepAnvilMark(g, tnow); const a = c.anv, el = (tnow - a.t) / 1000, x = ANVIL.x * WT + 8, y = ANVIL.y * WT;
+  if (a.k === 'bright') { const br = brightPx(), gl = .5 + .3 * Math.sin(tnow / 250);
+    const gr = g.createRadialGradient(x, y - 4, 1, x, y - 4, 24); gr.addColorStop(0, `rgba(255,228,138,${gl})`); gr.addColorStop(1, 'rgba(255,228,138,0)'); g.fillStyle = gr; g.fillRect(x - 24, y - 28, 48, 48);
+    g.drawImage(br, x - 4, y - 10 + Math.round(Math.sin(tnow / 300))); if (el < 1.2) { g.fillStyle = '#fff1a8'; for (let i = 0; i < 12; i++) { const an = i / 12 * 6.28, r = el * 30; g.fillRect(x + Math.cos(an) * r, y - 5 + Math.sin(an) * r, 2, 2); } } return; }
+  const sh = shardPx(); let gap = 0;
+  if (a.k === 'split' || a.k === 'runes') gap = Math.min(4, el * 20); if (a.k === 'creep') gap = Math.max(0, 4 - el * 2.4);
+  const w = sh.width, h = sh.height, sx = x - Math.floor(w / 2), sy = y - h + 1, hw = Math.floor(w / 2);
+  g.drawImage(sh, 0, 0, hw, h, sx - Math.round(gap), sy, hw, h); g.drawImage(sh, hw, 0, w - hw, h, sx + hw + Math.round(gap), sy, w - hw, h);
+  g.fillStyle = `rgba(200,190,215,${.35 + .2 * Math.sin(tnow / 400)})`; for (let i = 0; i < 3; i++) g.fillRect(x - 3 + i * 3, sy - 3 - ((tnow / 120 + i * 5) % 8), 1, 1);   // grey mist curling up
+  if (a.k === 'runes') { g.fillStyle = '#ffd36b'; for (let i = 0; i < 6; i++) { const an = tnow / 300 + i / 6 * 6.28, r = 9 - Math.min(6, el * 3); g.fillRect(Math.round(x + Math.cos(an) * r), Math.round(y - 5 + Math.sin(an) * r * .6), 2, 1); } }
+}
+// ---- the Deep's corner of the World HUD: hearts, shards and the MOVES button
+function deepHudRow() {
+  const h = document.getElementById('whud'); if (!h) return; let r = document.getElementById('dhud');
+  const on = WR && (WR.cur === 'deep' || (WR.cur === 'cave' && deepOpen()));
+  if (!on) { if (r) r.remove(); return; }
+  if (!r) { r = document.createElement('div'); r.id = 'dhud'; h.appendChild(r); }
+  const d = DS(), hp = deepHp(), max = deepMaxHp(), key = [hp, max, d.shards, d.moves.length, WR.cur].join();
+  if (r.dataset.k === key) return; r.dataset.k = key; r.innerHTML = '';
+  const hs = document.createElement('span'); hs.className = 'dhs'; for (let i = 0; i < max / 2; i++) hs.appendChild(heartPx(hp >= i * 2 + 2 ? 1 : hp === i * 2 + 1 ? .5 : 0)); r.appendChild(hs);
+  const sh = document.createElement('span'); sh.className = 'dsh'; sh.appendChild(shardPx()); sh.append(' ' + (d.shards || 0) + ' SHARD' + (d.shards === 1 ? '' : 'S')); r.appendChild(sh);
+  if (d.moves.filter(id => !DMOVES[id].passive).length && WR.cur === 'deep') { const b = document.createElement('button'); b.textContent = 'GET READY'; b.onclick = () => readyCard(null); r.appendChild(b); }
+}
+
 // ===================== Hearthsvale: the villagers' voices (see the Hearthsvale World Bible) =====================
 // Everyday lines with personality, reactions to this week's circus act, and a relieved line once it's beaten.
 const LORE = {
@@ -4881,6 +5654,7 @@ function talkInner(id) {
     const done = { bjorn: ['MY LUCKY DUMBBELL! You legend!', 'Here, take my old training top. You\'ve earned it.'], orvel: ['My glasses! Oh, now I can see you! You\'re taller than I thought.', 'Let me teach you a little spell as thanks.'], rose: ['He smiled? Oh, that makes my whole week.', 'You have a good heart. My garden is always open to you.'], kai: ['I heard the bell.', 'You showed up, step by step. Sit with me a moment. I will teach you to be still.'] }[id];
     return dialog(id, done, () => questReward(id));
   }
+  if (deepTalk(id)) return;                          // the Deep: Bjørn's news, Sir Sandbag, moves to teach, the shard scene
   if (Q && mgDone(id)) return mgHandIn(id);            // 1b. mentor goal hand-in
   if (s === 0 && storyOpen(id)) {                      // 2. story quest offer
     const intro = {
@@ -4971,6 +5745,7 @@ function questLog() {
   const L = [], nw = NS('wren'), np = NS('pip'), st = circusStage(), add = (sec, name, sub, ok) => L.push({ sec, name, sub, ok });
   if (opSt() === 'meet') OP_M.filter(id => !S.opening.met[id]).forEach(id => add('STORY', 'Meet ' + OP_WHERE[id], 'From Ferro'));
   if (st) add('STORY', st === 'tent' ? 'Go inside the tent' : st === 'wagon' ? 'Check out the wagon' : CIRC().legend ? 'Talk to Orvel about the caravan' : 'Ask Orvel about the strange wagon', 'Circus Mañana');
+  if (dStory() === 1) { const left = DK3.filter(k => !dVisited()[k]); add('STORY', left.length ? 'Learn from ' + left.map(k => KEEPER[k]).join(', ').replace(/, ([^,]*)$/, ' and $1') : 'Tell Bjørn you\'re ready', left.length ? 'From Bjørn' : 'Ready! Go see Bjørn', !left.length); }
   if (famStage() === 'tellwren') add('STORY', 'Tell Wren about the Honeyfields', 'From Rose');
   if (zgStage() === 'tellwren') add('STORY', 'Tell Wren about Ziggy', 'From Orvel');
   Object.keys(WQ).forEach(id => { const s = wq(id); if (s === 1 || s === 2) add('STORY', s === 1 ? WQ[id].goal : WQ[id].back, s === 2 ? 'Ready! Go see ' + MN[id] : 'From ' + MN[id], s === 2); });
@@ -4988,7 +5763,8 @@ function openQuestLog() {
 }
 function worldHud() {
   const a = document.getElementById('warea'), q = document.getElementById('wquest'); if (!a) return;
-  a.textContent = { village: 'VILLAGE', tower: "ORVEL'S TOWER", cave: 'THE CAVE', forest: 'WHISPERWOOD', tent: 'CIRCUS MAÑANA', salon: "FERRO'S SALON", shrine: 'SHRINE PEAK', rose: "ROSE'S BAKERY" }[WR.cur];
+  a.textContent = { village: 'VILLAGE', tower: "ORVEL'S TOWER", cave: 'THE CAVE', deep: 'THE DEEP · FLOOR ' + ((WR.maps.deep && WR.maps.deep.deep) || 1), forest: 'WHISPERWOOD', tent: 'CIRCUS MAÑANA', salon: "FERRO'S SALON", shrine: 'SHRINE PEAK', rose: "ROSE'S BAKERY" }[WR.cur];
+  deepHudRow();
   const html = questLog().length ? '► WORLD QUEST LOG' : '';    // a plain button; the card lists everything
   if (q.dataset.h !== html) { q.dataset.h = html; q.innerHTML = html; } q.onclick = openQuestLog;
 }
@@ -5054,7 +5830,7 @@ function worldDraw() {
   cx = M.w * WT <= vw ? (M.w * WT - vw) / 2 : Math.max(0, Math.min(M.w * WT - vw, cx));
   cy = M.h * WT <= vh ? (M.h * WT - vh) / 2 : Math.max(0, Math.min(M.h * WT - vh, cy));
   cx = Math.round(cx * sc) / sc; cy = Math.round(cy * sc) / sc;
-  g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = WR.cur === 'shrine' ? '#a9d8f2' : WR.cur === 'cave' ? '#0c0910' : WR.cur === 'tower' ? '#1a1630' : WR.cur === 'tent' ? '#0e0810' : WR.cur === 'salon' ? '#3a2030' : WR.cur === 'rose' ? '#2e1c10' : '#2f6b2a'; g.fillRect(0, 0, cv.width, cv.height);
+  g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = WR.cur === 'shrine' ? '#a9d8f2' : WR.cur === 'cave' || WR.cur === 'deep' ? '#0c0910' : WR.cur === 'tower' ? '#1a1630' : WR.cur === 'tent' ? '#0e0810' : WR.cur === 'salon' ? '#3a2030' : WR.cur === 'rose' ? '#2e1c10' : '#2f6b2a'; g.fillRect(0, 0, cv.width, cv.height);
   g.setTransform(sc, 0, 0, sc, -cx * sc, -cy * sc); g.imageSmoothingEnabled = false;
   g.drawImage(M.bg, 0, 0);
   const draws = [], shadow = (x, y, rx) => { g.fillStyle = 'rgba(20,40,10,.24)'; g.beginPath(); g.ellipse(x, y, rx, 3, 0, 0, 7); g.fill(); };
@@ -5114,7 +5890,7 @@ function worldDraw() {
     else if (circusGate() && NEWC[e.id]) mark = '';
     else if (NEWC[e.id]) { const n = NS(e.id), rt = rlTask(e.id); mark = (rt && rt.done) || (e.id === 'wren' && n.box && n.met == null) || (e.id === 'pip' && n.feather && !n.featherBack) ? '?' : (e.id === 'wren' && n.moved == null) || nrlOffer(e.id) || (e.id === 'wren' && wrenStage() >= 3 && !n.home) ? '!' : n.met != null && (frEarned(e.id) > (WS().seen[e.id] || 0) || (e.id === 'wren' && gladeWait() && (gladeOpen() || WS().gladeTold !== dn())) || (e.id === 'fisher' && pondWait())) ? 'H' : ''; }   // H = a friendship heart is waiting (not a quest)
     else if (circusGate()) mark = e.id === 'orvel' && circusStage() === 'orvel' ? '!' : '';
-    else { const s = wq(e.id), rt = rlTask(e.id); mark = s === 2 || mgDone(e.id) ? 'S?' : storyOpen(e.id) || mgReady(e.id) ? 'S!' : (rt && rt.done) ? '?' : rlOffer(e.id) ? '!' : ''; }
+    else { const s = wq(e.id), rt = rlTask(e.id); mark = s === 2 || mgDone(e.id) ? 'S?' : storyOpen(e.id) || mgReady(e.id) || deepMark(e.id) ? 'S!' : (rt && rt.done) ? '?' : rlOffer(e.id) ? '!' : ''; }
     if (!mark) return;
     if (mark === 'H') { heartMark(g, e.x * WT + 8, (e.y + 1) * WT - 40 + Math.round(Math.sin(tnow / 250) * 1.5)); return; }
     if (mark[0] === 'S') { storyBadge(g, e.x * WT + 8, (e.y + 1) * WT - 46 + Math.round(Math.sin(tnow / 250) * 2), mark[1], tnow); return; } const x = e.x * WT + 8, y = (e.y + 1) * WT - 40 + Math.round(Math.sin(tnow / 250) * 1.5);
@@ -5133,13 +5909,14 @@ function worldDraw() {
   if (M.dark) {
     const D = WR.dark || (WR.dark = document.createElement('canvas')); if (D.width !== Math.ceil(vw) + 2) { D.width = Math.ceil(vw) + 2; D.height = Math.ceil(vh) + 2; }
     const d = D.getContext('2d'); d.globalCompositeOperation = 'source-over'; d.clearRect(0, 0, D.width, D.height); d.fillStyle = `rgba(8,4,18,${Math.min(.85, M.dark * 2.2)})`; d.fillRect(0, 0, D.width, D.height); d.globalCompositeOperation = 'destination-out';
-    const L = [[p.x * WT, p.y * WT - 4, WR.cur === 'cave' ? 60 : 140]]; if (M.tent) L.push([6.5 * WT, 4 * WT, boss().won ? 50 : 95]); M.props.filter(q => q.type === 'crystal' || q.type === 'candle').forEach(q => L.push([q.x * WT + 8, q.y * WT + 8, q.type === 'candle' ? 40 : 26]));
+    const L = [[p.x * WT, p.y * WT - 4, WR.cur === 'cave' || WR.cur === 'deep' ? 64 : 140]]; if (M.tent) L.push([6.5 * WT, 4 * WT, boss().won ? 50 : 95]); M.props.filter(q => !q.hidden && (q.type === 'crystal' || q.type === 'candle' || q.type === 'deepcrack' || q.type === 'deepdown' || q.type === 'gloomling')).forEach(q => L.push([q.x * WT + 8, q.y * WT + 8, q.type === 'candle' ? 40 : q.type === 'deepcrack' ? 34 : q.type === 'deepdown' ? 30 : q.type === 'gloomling' ? 22 : 26]));
     L.forEach(([x, y, r]) => { const gr = d.createRadialGradient(x - cx, y - cy, 2, x - cx, y - cy, r); gr.addColorStop(0, 'rgba(0,0,0,1)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); d.fillStyle = gr; d.beginPath(); d.arc(x - cx, y - cy, r, 0, 7); d.fill(); });
     g.drawImage(D, cx, cy);
     if (M.tent && !boss().won) { const gr = g.createRadialGradient(6.5 * WT, 4.5 * WT, 4, 6.5 * WT, 4.5 * WT, 60); gr.addColorStop(0, 'rgba(255,236,170,.22)'); gr.addColorStop(1, 'rgba(255,236,170,0)'); g.fillStyle = gr; g.fillRect(0, 0, M.w * WT, M.h * WT); }
+    M.props.filter(q => !q.hidden && (q.type === 'deepcrack' || q.type === 'deepdown')).forEach(q => { const x = q.x * WT + 8, y = q.y * WT + (q.type === 'deepcrack' ? 14 : 8), gr = g.createRadialGradient(x, y, 1, x, y, 26); gr.addColorStop(0, 'rgba(176,130,255,.45)'); gr.addColorStop(1, 'rgba(176,130,255,0)'); g.fillStyle = gr; g.fillRect(x - 26, y - 26, 52, 52); });
     M.props.filter(q => q.type === 'crystal').forEach(q => { const gr = g.createRadialGradient(q.x * WT + 8, q.y * WT + 8, 1, q.x * WT + 8, q.y * WT + 8, 15); gr.addColorStop(0, 'rgba(127,215,255,.4)'); gr.addColorStop(1, 'rgba(127,215,255,0)'); g.fillStyle = gr; g.fillRect(q.x * WT - 8, q.y * WT - 8, 32, 32); });
   }
-  circusDraw(g, performance.now()); famDrawKey(g, tnow);
+  circusDraw(g, performance.now()); famDrawKey(g, tnow); deepDrawFx(g, tnow);
   dnDraw(g, cx, cy, vw, vh, tnow);
   { const fl = dayLight().flies; if (M.flies && fl > .02 && !(WR.cine && WR.cine.glade)) M.flies.forEach(([fx, fy], i) => { const t = tnow / 1000 + i * 1.7, x = fx * WT + Math.sin(t * .9 + i) * 10, y = fy * WT + Math.cos(t * .7 + i * 2) * 7, a = (.65 + .35 * Math.sin(t * 3 + i)) * fl, r = 12;   // fireflies: evening and night only
     g.save(); g.globalCompositeOperation = 'lighter'; const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, `rgba(255,236,130,${a * .5})`); gr.addColorStop(1, 'rgba(255,236,130,0)'); g.fillStyle = gr; g.fillRect(x - r, y - r, r * 2, r * 2); g.restore();
